@@ -1,0 +1,23 @@
+name: Guardian-01-OpSec
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+            - uses: actions/checkout@v4
+            - name: Escaneo tokens y tracking
+        run: |
+          python3 - << 'PY'
+          import pathlib, re, sys
+          tok=re.compile(r"(ghp_|gho_|github_pat_|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9\-]{20,})")
+          trk=re.compile(r"(googletagmanager|google-analytics|mixpanel|hotjar)", re.I)
+          bad=[]
+          for p in pathlib.Path(".").rglob("*"):
+              if ".git" in p.parts: continue
+              if p.is_file() and p.suffix in [".py",".js",".sh",".json",".yml",".yaml",".md"]:
+                  t=p.read_text(errors="ignore")
+                  if tok.search(t): bad.append(f"TOKEN {p}")
+                  if trk.search(t): bad.append(f"TRACK {p}")
+          print("\n".join(bad) if bad else "LIMPIO")
+          sys.exit(1 if bad else 0)
+          PY

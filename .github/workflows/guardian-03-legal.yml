@@ -1,0 +1,22 @@
+name: Guardian-03-Legal
+on: [pull_request]
+jobs:
+  header:
+    runs-on: ubuntu-latest
+    steps:
+            - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+            - name: Exigir header CC BY-NC-ND + 51/49
+        run: |
+          git diff --name-only origin/${{ github.base_ref }}...HEAD > /tmp/files.txt
+          python3 - << 'PY'
+          import pathlib, sys
+          bad=[]
+          for line in pathlib.Path("/tmp/files.txt").read_text().splitlines():
+              p=pathlib.Path(line)
+              if p.is_file() and p.suffix in [".py",".js",".sh",".md"]:
+                  t=p.read_text(errors="ignore")
+                  if "ARKHE-VAULT-GLOBAL" not in t or "CC BY-NC-ND 4.0" not in t: bad.append(str(p))
+          print("Sin header: "+", ".join(bad) if bad else "HEADERS OK")
+          sys.exit(1 if bad else 0)
+          PY

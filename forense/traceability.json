@@ -5,16 +5,61 @@
   "did": "did:key:TU_DID",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-11-30T23:35:31.723759+00:00",
-  "total_archivos": 3,
+  "timestamp_utc": "2026-11-30T23:39:13.111589+00:00",
+  "total_archivos": 8,
   "archivos": [
+    {
+      "path": ".github/dependabot.yml",
+      "sha256": "b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b",
+      "bytes": 201,
+      "zkp": {
+        "commitment": "7f7c2bd2dab2a0afc4051cb570c37e08ca797d670ebcaf0b8c5699f1e3b3ebde",
+        "nonce": "ebb06b4a60791daf8ae9ea776f9d000875cf14e549423de37fb7b1cf9ba1771c"
+      }
+    },
+    {
+      "path": ".github/workflows/guardian-01-opsec.yml",
+      "sha256": "1411f81d0ef3a7652ed594deeaea8bf35395a38abd94d8e8ca62b81bdef429e7",
+      "bytes": 922,
+      "zkp": {
+        "commitment": "9c5196aa557bc1f28bf15ef881bb1474ce6dc232eac21ef5e7b51a53605556b4",
+        "nonce": "b0085aa5c29730ebe728408c829c98fcf7e28455719162e0d40dead6ac9c9137"
+      }
+    },
+    {
+      "path": ".github/workflows/guardian-02-integridad.yml",
+      "sha256": "b2278cb7f11ab1c9d29a0d1dcff623d9998556fd5a18881fc481f94026cd7717",
+      "bytes": 564,
+      "zkp": {
+        "commitment": "ccdbc9e3204e10aca69fc5193cb3d2c86c04a2358f8d223513ff34bc4c2aa9e8",
+        "nonce": "3bbb8111e282604d8d65e0fe3edda06135b5c843118cfcaa61b860937da4f598"
+      }
+    },
+    {
+      "path": ".github/workflows/guardian-03-legal.yml",
+      "sha256": "797a3ec70c8e67cc17e2e63d7f181c89ca35cff0549cb657cc3b4febc570ad7b",
+      "bytes": 854,
+      "zkp": {
+        "commitment": "e435d9b97f481e5e124bfdc6909946ba5e60b4503bd0e036dd21cb19df0e63ed",
+        "nonce": "28cba26dceac0f7fcd15d72a7cebefaccd6256c3bfa8e71ad2ad822930421c12"
+      }
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+      "bytes": 19,
+      "zkp": {
+        "commitment": "5da0450a672960b3899ad7992524a8ca69d3b5f2f8ff2ebfce824090fcff517b",
+        "nonce": "1f208a6b02787db3ab6248b0789f1da70e5572ced31f824a5dc26ca026bb17d0"
+      }
+    },
     {
       "path": "README.md",
       "sha256": "c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e",
       "bytes": 18,
       "zkp": {
-        "commitment": "06403a33aa293591419b8377cfbdbbef05f6379a11f2ee461c12dea4122b8799",
-        "nonce": "071e77b2411731f98a03c4463517776295a76de231c384975115725ffae16a71"
+        "commitment": "2a5498f9f1134229125e85c22c2111d025b04863fa57fa3df4e404a1d229c692",
+        "nonce": "761de1fa86c671df95139cc516cc654857f461019a028ea50968850aa016e3ee"
       }
     },
     {
@@ -22,8 +67,8 @@
       "sha256": "f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880",
       "bytes": 3262,
       "zkp": {
-        "commitment": "b32c74236b123f6064b7ef230112ae96d444d186ec96575e1fb5b38973f3866d",
-        "nonce": "b9fd38978baf38e9972e8986f5c20d7ed5cfd61d0d22769eb22e23ead444772a"
+        "commitment": "2445eb675b5b88d506898effa0c05728dc2ab2e7d7ac6533ea4782d0ab2124d1",
+        "nonce": "6a525f2524c8a9d38d91b5d0ac331977a76a4d35753a186997fcbacacf62f760"
       }
     },
     {
@@ -31,8 +76,8 @@
       "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
       "bytes": 710,
       "zkp": {
-        "commitment": "fde368b61f607925ef615f90493b46a57b7e86d1138489d0b868a26946fd5b0b",
-        "nonce": "40169fbc1b7b0e8357191170dab02e149b3df17bb8a8a1517888486698b62715"
+        "commitment": "e4e154a8f4a5e97bb7640152f664a55b98d627e5f95162cc3a42960cf2f1a37e",
+        "nonce": "7fbfe8b4801baddb5e87e7e4197ec1d08817fb407ea45a4bf36fb33d6cbb4a5a"
       }
     }
   ]
