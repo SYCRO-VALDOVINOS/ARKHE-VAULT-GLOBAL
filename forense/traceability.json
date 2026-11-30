@@ -5,7 +5,7 @@
   "did": "did:key:TU_DID",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-11-30T23:39:13.111589+00:00",
+  "timestamp_utc": "2026-11-30T23:58:06.989474+00:00",
   "total_archivos": 8,
   "archivos": [
     {
@@ -13,26 +13,26 @@
       "sha256": "b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b",
       "bytes": 201,
       "zkp": {
-        "commitment": "7f7c2bd2dab2a0afc4051cb570c37e08ca797d670ebcaf0b8c5699f1e3b3ebde",
-        "nonce": "ebb06b4a60791daf8ae9ea776f9d000875cf14e549423de37fb7b1cf9ba1771c"
+        "commitment": "fcb092be072a8f06c707a481c0c85ac32d92be1ad1dc91751eeb7755f5863858",
+        "nonce": "173ddb543da1f90ca82e1cfed5cb0b6368a52dcac5bf067c29b5feeacdad0a80"
       }
     },
     {
       "path": ".github/workflows/guardian-01-opsec.yml",
-      "sha256": "1411f81d0ef3a7652ed594deeaea8bf35395a38abd94d8e8ca62b81bdef429e7",
-      "bytes": 922,
+      "sha256": "7794a73e1e98395e272eed3b196762325d1a204bb0cdbcf1e9a2189047153957",
+      "bytes": 762,
       "zkp": {
-        "commitment": "9c5196aa557bc1f28bf15ef881bb1474ce6dc232eac21ef5e7b51a53605556b4",
-        "nonce": "b0085aa5c29730ebe728408c829c98fcf7e28455719162e0d40dead6ac9c9137"
+        "commitment": "45fd9c684508d6569f99bbdce4bdda8d11b64a59bf687a9090451c1f424afae9",
+        "nonce": "c872c845e558006f7b09eed7d285de3e4e91ac01a378b44c2303c9fcd03d628b"
       }
     },
     {
       "path": ".github/workflows/guardian-02-integridad.yml",
-      "sha256": "b2278cb7f11ab1c9d29a0d1dcff623d9998556fd5a18881fc481f94026cd7717",
-      "bytes": 564,
+      "sha256": "dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c",
+      "bytes": 546,
       "zkp": {
-        "commitment": "ccdbc9e3204e10aca69fc5193cb3d2c86c04a2358f8d223513ff34bc4c2aa9e8",
-        "nonce": "3bbb8111e282604d8d65e0fe3edda06135b5c843118cfcaa61b860937da4f598"
+        "commitment": "51177e6564500a6587b225fa8c665d155e44396b0489cdaea97f4f23afd91acb",
+        "nonce": "455bc4723396a34673b8ab4f29ca601e5607cc91ee0cc42abf22577992a80bf3"
       }
     },
     {
@@ -40,8 +40,8 @@
       "sha256": "797a3ec70c8e67cc17e2e63d7f181c89ca35cff0549cb657cc3b4febc570ad7b",
       "bytes": 854,
       "zkp": {
-        "commitment": "e435d9b97f481e5e124bfdc6909946ba5e60b4503bd0e036dd21cb19df0e63ed",
-        "nonce": "28cba26dceac0f7fcd15d72a7cebefaccd6256c3bfa8e71ad2ad822930421c12"
+        "commitment": "6c2ac020d7b51cc3ec0f1e52eefe8d6fba0505f71f3eaa6eab07103484a779c7",
+        "nonce": "6a8516da1612080d23c537f73764169ea8e2e0c6a80f68788b966132b32fe3de"
       }
     },
     {
@@ -49,8 +49,8 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
       "bytes": 19,
       "zkp": {
-        "commitment": "5da0450a672960b3899ad7992524a8ca69d3b5f2f8ff2ebfce824090fcff517b",
-        "nonce": "1f208a6b02787db3ab6248b0789f1da70e5572ced31f824a5dc26ca026bb17d0"
+        "commitment": "611d20b1df9fc41cf26d86a9c6809745c9f8e5e20bb26e3c7786f3fbfb210b4c",
+        "nonce": "607ec0a6ac6e588ad6142b37a2ea32167c66f4955f869332063062ea4adc96bb"
       }
     },
     {
@@ -58,8 +58,8 @@
       "sha256": "c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e",
       "bytes": 18,
       "zkp": {
-        "commitment": "2a5498f9f1134229125e85c22c2111d025b04863fa57fa3df4e404a1d229c692",
-        "nonce": "761de1fa86c671df95139cc516cc654857f461019a028ea50968850aa016e3ee"
+        "commitment": "98188ca0abffab939f75c26c02555dc979b53f9fe5334f7129bb0cf954c45f0a",
+        "nonce": "969d1f2e2e876375656dabd467b16c02af6c2a6a9a4d9d5626d635a515e9ae12"
       }
     },
     {
@@ -67,8 +67,8 @@
       "sha256": "f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880",
       "bytes": 3262,
       "zkp": {
-        "commitment": "2445eb675b5b88d506898effa0c05728dc2ab2e7d7ac6533ea4782d0ab2124d1",
-        "nonce": "6a525f2524c8a9d38d91b5d0ac331977a76a4d35753a186997fcbacacf62f760"
+        "commitment": "5adc92fbebc422a9f232d9ab3aeae9b7bf6540f46592df03311e5bb592d8d267",
+        "nonce": "4742798d1a9f30c3f5008a1e9fcc7f1253a6120405722d1735bdbc3410da481a"
       }
     },
     {
@@ -76,8 +76,8 @@
       "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
       "bytes": 710,
       "zkp": {
-        "commitment": "e4e154a8f4a5e97bb7640152f664a55b98d627e5f95162cc3a42960cf2f1a37e",
-        "nonce": "7fbfe8b4801baddb5e87e7e4197ec1d08817fb407ea45a4bf36fb33d6cbb4a5a"
+        "commitment": "28cac7dc26855e920b9de30d84e266e6b188fea3f102a08a2d6025e9c4a67422",
+        "nonce": "05060191842810a364abc80ce82954634cec3ce5d3197b87858e59a90edfb190"
       }
     }
   ]
