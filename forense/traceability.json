@@ -1,11 +1,11 @@
 {
   "proyecto": "ARKHE-VAULT-GLOBAL",
   "org": "SYCRO-VALDOVINOS",
-  "seudonimo": "TU-SEUDONIMO",
+  "seudonimo": "TU-SEUDONIMO-REAL",
   "did": "did:key:TU_DID",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-11-30T23:33:10.465602+00:00",
+  "timestamp_utc": "2026-11-30T23:35:31.723759+00:00",
   "total_archivos": 3,
   "archivos": [
     {
@@ -13,8 +13,8 @@
       "sha256": "c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e",
       "bytes": 18,
       "zkp": {
-        "commitment": "c084c331f813f6820dd0f41934e0906bb36b298271751f74b4543c44a7df3806",
-        "nonce": "2654028e910671f5aeeabb5c9d9bd3e7470441be97312052deddac638c6abfde"
+        "commitment": "06403a33aa293591419b8377cfbdbbef05f6379a11f2ee461c12dea4122b8799",
+        "nonce": "071e77b2411731f98a03c4463517776295a76de231c384975115725ffae16a71"
       }
     },
     {
@@ -22,17 +22,17 @@
       "sha256": "f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880",
       "bytes": 3262,
       "zkp": {
-        "commitment": "47eaff6437c70002a2ebd7ec5d3c5d2494f4e57e7a9dbde91903c52e40b26bdc",
-        "nonce": "44c1b245700d962e3e6bdc6f21ee23c8ac86e69ed73d20dc8074d5738a89b43a"
+        "commitment": "b32c74236b123f6064b7ef230112ae96d444d186ec96575e1fb5b38973f3866d",
+        "nonce": "b9fd38978baf38e9972e8986f5c20d7ed5cfd61d0d22769eb22e23ead444772a"
       }
     },
     {
       "path": "arkhe_vault/verificador.py",
-      "sha256": "fa8b674caba972b999316e24d3c9e44c7c9cafd5519955102e9faf9c53f50ba8",
-      "bytes": 160,
+      "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
+      "bytes": 710,
       "zkp": {
-        "commitment": "909e7f6df758b095ba45380b3e8c6ccd4f47ac07fe39bc42ad30ce76543b3a34",
-        "nonce": "ffef4575e78031533e7332ebc92677cec1d24da22dd9ca9ed8435379aed3037b"
+        "commitment": "fde368b61f607925ef615f90493b46a57b7e86d1138489d0b868a26946fd5b0b",
+        "nonce": "40169fbc1b7b0e8357191170dab02e149b3df17bb8a8a1517888486698b62715"
       }
     }
   ]
