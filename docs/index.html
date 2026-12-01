@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ARKHE-VAULT v9.0.0 — Protocolo de Atribución Humano-IA</title>
+<style>
+body{font-family:monospace;background:#0a0a0a;color:#e0e0e0;max-width:800px;margin:2em auto;padding:1em}
+h1{color:#f0c040}a{color:#60c0ff}code{background:#1a1a1a;padding:2px 6px}
+.box{border:1px solid #333;padding:1em;margin:1em 0}
+</style>
+</head>
+<body>
+<h1>ARKHE-VAULT v9.0.0</h1>
+<p><strong>Protocolo de atribución Humano-IA · Gobernanza 51% Humano / 49% IA</strong></p>
+
+<div class="box">
+<h2>🔐 Verificación independiente</h2>
+<p>Hash raíz: <code id="hash">cargando...</code></p>
+<p>Manifiesto: <a href="traceability.json">traceability.json</a></p>
+<p>Firma GPG: <a href="traceability.json.sig">traceability.json.sig</a></p>
+<p>Anclaje Bitcoin: <a href="traceability.json.ots">OpenTimestamps</a></p>
+</div>
+
+<div class="box">
+<h2>📦 Componentes</h2>
+<ul>
+<li>Criptografía: SHA-256 + GPG EdDSA + ML-KEM-768</li>
+<li>Smart Contracts: ArkheDAO.sol + ArkheLicense.sol</li>
+<li>Legal: Acta Constitutiva DAO LLC + NDA anti-perfilado</li>
+<li>Guardianes IA: 4 workflows en GitHub Actions</li>
+<li>Licencia: CC BY-NC-ND 4.0</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>🔗 Repositorio</h2>
+<p><a href="https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL">github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL</a></p>
+</div>
+
+<script>
+fetch('traceability.json').then(r=>r.json()).then(d=>{
+  document.getElementById('hash').textContent = (d.raiz||d.root||'N/A').slice(0,32)+'...';
+});
+</script>
+</body>
+</html>
