@@ -1,14 +1,22 @@
 # Reporte Forense
 
-- Fecha: 2026-12-01T01:29:41.711578+00:00
+- Fecha: 2026-12-01T01:39:46.220532+00:00
 - Seudonimo: ARKHE-VALDOVINOS
-- Archivos: 8
+- Archivos: 16
 
 - `b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b` .github/dependabot.yml
+- `8eb42065477ecc1d68c28b3c2996251b691721928085347c793bc2ddaf3ced09` .github/workflows/codeql.yml
 - `a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963` .github/workflows/guardian-01-opsec.yml
 - `dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c` .github/workflows/guardian-02-integridad.yml
 - `71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882` .github/workflows/guardian-03-legal.yml
 - `862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793` .gitignore
-- `c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e` README.md
+- `88bf677719340e019c01c0e97e32432d058b0ef3ffb9a4b61ae6543dfe1ee52c` CONTRIBUTING.md
+- `bb4d39e29583e69ee8428d33b37b10dcbd1b1107d52e089f3a5f55b5fa8a1781` LICENSE
+- `a6858911a920786996b18a209fe59cad2c5e17e084a6a08fa60c8875f28f5bf3` NOTICE
+- `06ddfc6ef513e1a8c9d322378c71c6553a6b8427872269c6b2e2b165067c83a0` README.md
+- `d62d0cbc0ac71cbf7d174313b1009f63c314ab8d3191bb0ab426184fa9fffcf3` SECURITY.md
 - `f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880` arkhe_orquestador.py
 - `3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680` arkhe_vault/verificador.py
+- `4bd6e87bfff82b283db71a57b5aa6928c5e11a6172f8bf84bf8f1f87ce240ba0` docs/README.md
+- `f3926dbff139021f4d02006864189598b956993067dc7ffe085b5dd7c292ebcc` setup.sh
+- `e39a6f822b0a685095d12b8abc2be9604e8b0debbf4ab3fcc53115780fbb7eaf` web/index.html

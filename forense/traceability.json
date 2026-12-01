@@ -5,16 +5,25 @@
   "did": "did:key:z6MkjxjmYCEE3o1tKJTBsFWCJTLthDTPFpnVjNX29tzjPyPB",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-12-01T01:29:41.711578+00:00",
-  "total_archivos": 8,
+  "timestamp_utc": "2026-12-01T01:39:46.220532+00:00",
+  "total_archivos": 16,
   "archivos": [
     {
       "path": ".github/dependabot.yml",
       "sha256": "b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b",
       "bytes": 201,
       "zkp": {
-        "commitment": "0a0786c754b8b931322d91ef18e9d817c94bed45894f07d6268a03daccd0d8ac",
-        "nonce": "009cef74ab3e627103596f78aee034f48e14a55088739e21b54bb8ee26e9ffab"
+        "commitment": "6418d3a56b5cf605098db72cded11351f816102614defda61324ce16c5df45c0",
+        "nonce": "8ac3979ccd6911c360e0fe9baa42ced30932c490d32a9d400570a2bef38915ff"
+      }
+    },
+    {
+      "path": ".github/workflows/codeql.yml",
+      "sha256": "8eb42065477ecc1d68c28b3c2996251b691721928085347c793bc2ddaf3ced09",
+      "bytes": 323,
+      "zkp": {
+        "commitment": "09438dc5c53ed28f66675e0ca4fd2c13d77d02233c8ff69e6cebf1d2501bc9c9",
+        "nonce": "d8dbc7516c8ef95fcec3fd9e3bfb9175872c9455e8ea982eb84adf05a72920f0"
       }
     },
     {
@@ -22,8 +31,8 @@
       "sha256": "a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963",
       "bytes": 811,
       "zkp": {
-        "commitment": "7ff79566959a9339f0fb228aa806579afed7b0ce5b24199dcea5ad9c9917ec52",
-        "nonce": "d917cef015daf3b86bde1e3130012545d24dc5a076eea7b92c77caa23e134b06"
+        "commitment": "febe12297405d3325c6ea7796fb309593dbf68c42851183a3a08f305ef24f2a6",
+        "nonce": "9774da2f8a491f2b487487e5dc7d018bff004d8c76cfa3a70d006d35c55ce71a"
       }
     },
     {
@@ -31,8 +40,8 @@
       "sha256": "dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c",
       "bytes": 546,
       "zkp": {
-        "commitment": "9a092a668386f7a216c2cdcc902caeae32fca12e04d8ba5c2a1a98f37f3dd433",
-        "nonce": "7ba46223c6279b8d49ba51d462b5adbc5529fd6de0e21e6db3b220a04ec03a0f"
+        "commitment": "19d326f0b3251196eebd2f6956c70f2b5a08dc28a9545657a78859c7f8414fc3",
+        "nonce": "b8305bc378495d82b28f5644eef0100ec6d39a0825043d70c75cfbb8018460e5"
       }
     },
     {
@@ -40,8 +49,8 @@
       "sha256": "71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882",
       "bytes": 850,
       "zkp": {
-        "commitment": "960b6f376290d09c3ff9f2d8fa2b8fc51dc6b23daef9c8bb64e990358bd2a55a",
-        "nonce": "f877cabd67c4833505a87ff5eab694e86d16038685923de71d258c22e4ef9b19"
+        "commitment": "c0c061e769f28f916704cba8062bdb0c3ae23162c29b8ff09bd30e38d9f6ce5f",
+        "nonce": "ac858782d05928d33b7004a56fd91cf935bbf6a56b61e2ffde310dc5b137f16d"
       }
     },
     {
@@ -49,17 +58,53 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
       "bytes": 19,
       "zkp": {
-        "commitment": "501f08ba56be95d46b28f832a5b9ff8fdd8fdc813f38036926ca70d14a368b6d",
-        "nonce": "df2a5bacc6cd01ca495cc1fcad96e676842eccc6d3e72e089db98ad482101740"
+        "commitment": "c8085737517ef40b2fa574175fc77384b12953d22c77d70d932e977a85aeb224",
+        "nonce": "db4383b52e775965c1830c31bcd047e59dc1db0a75185f499e58cae7d1bb09cb"
+      }
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "88bf677719340e019c01c0e97e32432d058b0ef3ffb9a4b61ae6543dfe1ee52c",
+      "bytes": 356,
+      "zkp": {
+        "commitment": "8c7ed39d439f8546317e1379b61571c23bcd29ab62689e0eab5d36d3c809da3b",
+        "nonce": "8785678a4c785773bf417fe9521687ea7abec17960287432df9527916878d6ec"
+      }
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "bb4d39e29583e69ee8428d33b37b10dcbd1b1107d52e089f3a5f55b5fa8a1781",
+      "bytes": 347,
+      "zkp": {
+        "commitment": "50e21abc9a7d0fa78eb4d56269a9bb2c65c045aa53b3e42a941124ab0289d670",
+        "nonce": "147bf9668d3eec94b7d1cf5a3a7a583cb9dbad9f92142197d85dc8c3b0b565fd"
+      }
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "a6858911a920786996b18a209fe59cad2c5e17e084a6a08fa60c8875f28f5bf3",
+      "bytes": 444,
+      "zkp": {
+        "commitment": "9702ef8439c4d4843549dcb04016b235fb470da3390e8315c0674354d94a7470",
+        "nonce": "1e79ca463a74b070b7cef8999a19174a2323ad9a7c89c592ce2feb84f95b9189"
       }
     },
     {
       "path": "README.md",
-      "sha256": "c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e",
-      "bytes": 18,
+      "sha256": "06ddfc6ef513e1a8c9d322378c71c6553a6b8427872269c6b2e2b165067c83a0",
+      "bytes": 429,
       "zkp": {
-        "commitment": "1553d6aa84c92b98ca13766a69abde11392c570f34f5d5f611398969bd9dc323",
-        "nonce": "5fad5fd85f116f9a86cead7b4a9126fba1424621f4ce2a7251db9205f8717fb8"
+        "commitment": "f81db23b51988acffe92ca2b0ecfddbdbf566bb6eae3938763ff8c9d7c461931",
+        "nonce": "17d45a772afc8fa69de282bf2eee43cf49abbacefce9b19c707c77f227a0020f"
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "d62d0cbc0ac71cbf7d174313b1009f63c314ab8d3191bb0ab426184fa9fffcf3",
+      "bytes": 341,
+      "zkp": {
+        "commitment": "8ec229647f3601f7d9745256e3fc2bfca8802fa027a0c58cf2782e5430aa9754",
+        "nonce": "39dbbc1a6a58adb83c7b0648e0de2d3df197b679c9f469b6a181a02030ee3ba4"
       }
     },
     {
@@ -67,8 +112,8 @@
       "sha256": "f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880",
       "bytes": 3262,
       "zkp": {
-        "commitment": "dfd6dddc48bfa379859aa73071cf3f102b2b3c04d94001ee86868b1a5ad2a756",
-        "nonce": "2d56c609ca604d6ef37bd9e1681c0f28bcbe3146e78c3edaed60951d0f30a9c8"
+        "commitment": "59eb0980004e67fd06cb7c29e6c308becf90ca67a3b82c99e911ecf76e7efc54",
+        "nonce": "0cb94407c741eb47948f72c27e9a6f03a5dbb9c565ece3c928fe438a01ac3d24"
       }
     },
     {
@@ -76,8 +121,35 @@
       "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
       "bytes": 710,
       "zkp": {
-        "commitment": "397b57118e55274caf2da73700dfb5dd62bcbea8d0c066f3ac3e4b39730cc48e",
-        "nonce": "0f54da554c56bf1630fbfda3088e55d8e7d9e5133724d89751287e860c6f8cfd"
+        "commitment": "97052f3ff305bc3e3d667aa5d78641bb3a5151cc927ce677c606bc5716873d90",
+        "nonce": "cb789c02c9ee3c4c98a89fe5bdd187b486af8c28a9a66024c448a327db0f8b83"
+      }
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "4bd6e87bfff82b283db71a57b5aa6928c5e11a6172f8bf84bf8f1f87ce240ba0",
+      "bytes": 71,
+      "zkp": {
+        "commitment": "eec25272be9236bbd7d9e646e4e96f3d8c86d63038280679c74bcf21f9cc0fa1",
+        "nonce": "5298069bc2bafac8c7206cbf4841e0e993aec46b8fe5c1285fbf251b0ed5b8c9"
+      }
+    },
+    {
+      "path": "setup.sh",
+      "sha256": "f3926dbff139021f4d02006864189598b956993067dc7ffe085b5dd7c292ebcc",
+      "bytes": 388,
+      "zkp": {
+        "commitment": "6d1c27afb5d8e69a415212b124c0b9fe608a15a520ec33d0a3910ac9cfa74100",
+        "nonce": "f575c7cce63119a1350f09cc2d3c28a0ae2890271e2b3e3ca76a597088db8e32"
+      }
+    },
+    {
+      "path": "web/index.html",
+      "sha256": "e39a6f822b0a685095d12b8abc2be9604e8b0debbf4ab3fcc53115780fbb7eaf",
+      "bytes": 219,
+      "zkp": {
+        "commitment": "e4b7a5002c50116772c6306cf082716136ec0cae3e77e36bb2b17effb05bf9a5",
+        "nonce": "97b1f856460fffbb97a999ba781e4b709acef36ea34276381c7024c0a83381b1"
       }
     }
   ]
