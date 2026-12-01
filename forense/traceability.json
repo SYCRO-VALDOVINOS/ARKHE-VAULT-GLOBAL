@@ -5,7 +5,7 @@
   "did": "did:key:TU_DID_QUE_SACASTE",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-12-01T19:37:33.084542+00:00",
+  "timestamp_utc": "2026-12-01T20:41:27.620330+00:00",
   "total_archivos": 43,
   "archivos": [
     {
@@ -73,8 +73,8 @@
     },
     {
       "path": ".github/workflows/guardian-02-integridad.yml",
-      "sha256": "dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c",
-      "bytes": 546,
+      "sha256": "14c2d406cfc3767a6343a5f1dad1ab256f63b4eeedaf6bc047d8b07d8c8988fd",
+      "bytes": 634,
       "zkp": {
         "commitment": "f91addb51fd26eba057d88806498636487cc0225d5bbfeb15bea0e0e25249a35",
         "nonce": "411abde14415cde129150a689266d4bc020f08d12b21d0ae4363eeee41757613"
@@ -91,8 +91,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "abc3355fb8281bad669ffb1dee09ed6c2e51412dd4c6dff9879aa2bbdde5c264",
-      "bytes": 111,
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+      "bytes": 19,
       "zkp": {
         "commitment": "9acc7385e94ca229d8095bb7fde2a3d4a16a365529ad2410f682fa9ca2c68b28",
         "nonce": "646c01eb06510dad8b6169f3762fac8ea8a9664e214bfb869c47cda9c6a509d1"
