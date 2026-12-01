@@ -1,1 +1,0 @@
-# Test Guardian 03 - ARKHE-VAULT-GLOBAL - CC BY-NC-ND 4.0

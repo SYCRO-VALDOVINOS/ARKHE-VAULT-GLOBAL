@@ -5,7 +5,7 @@
   "did": "did:key:TU_DID",
   "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-12-01T00:06:16.566894+00:00",
+  "timestamp_utc": "2026-12-01T00:12:19.903506+00:00",
   "total_archivos": 8,
   "archivos": [
     {
@@ -13,8 +13,8 @@
       "sha256": "b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b",
       "bytes": 201,
       "zkp": {
-        "commitment": "651538d44c35274c33d8c7bf304a8ef3002c9b6b23db5c9f4d573ed9e02d1039",
-        "nonce": "59b86280f408d83c12548c35808e97bab963e4609141e7d4ecb82d4b2f910551"
+        "commitment": "5fdee6ecb6d81a3f532ef183e68684d8b87ad82030f78713307e160669f051b6",
+        "nonce": "bbca56aef63686da59e05e88b92b8c84f4cb6f1ec2df4dda4b3d068bf3a3ab93"
       }
     },
     {
@@ -22,8 +22,8 @@
       "sha256": "a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963",
       "bytes": 811,
       "zkp": {
-        "commitment": "63a51f41bb6fa5b952fa164dcb1e7b77b2317d0405cac01adce9dfc1a9f56f43",
-        "nonce": "e203564b24c41122980bd7f684fe5778ecaa493df6ade77948baa7118f07c073"
+        "commitment": "11f3ca490225300aedf88efae268ab8eac4fc749f336f6d093ca9d79a8a0619d",
+        "nonce": "e937a8d56460af03bab20a7fc8ecaf800d294278fb6b07698ed894f368159315"
       }
     },
     {
@@ -31,8 +31,8 @@
       "sha256": "dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c",
       "bytes": 546,
       "zkp": {
-        "commitment": "300e8dc892d64ea21efc4d9005cf6947a080268d827ebf7617e4197298234495",
-        "nonce": "fff2c08d88e094be4a4901c0ea16d26912e6424b112a4996fa3b83a09a799cac"
+        "commitment": "7764893070546a7c0624f4631b870e08dc71f68d4f69554973c9eb9c89bfce6e",
+        "nonce": "07e5afb2e525bc261daf50de232775491c1b1202b794c425236c0f69b3ffeaf0"
       }
     },
     {
@@ -40,8 +40,8 @@
       "sha256": "71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882",
       "bytes": 850,
       "zkp": {
-        "commitment": "2f744c853b9f8ca0693e7af395341734aa4789b935f3e137d9a01199487646db",
-        "nonce": "f601ee5e4fe70aff96376d28c97edfbdeabdbff576e394ba681b8a19957b6043"
+        "commitment": "59bd4fbf7932098c04995cfe3b5f5239626db54a2ab3157e20a74c7e80878449",
+        "nonce": "f43ade2e2891f75770f7ed15fb31ba9217bf8874044f9be57f489a643d03141d"
       }
     },
     {
@@ -49,8 +49,8 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
       "bytes": 19,
       "zkp": {
-        "commitment": "1df7c7f5edb1ad9d2e8de1bb60889e469d09b1d3fce254f44406be05e3c79b55",
-        "nonce": "32be0f0e5250ef60c87e089d2728e8787fec575c26fd41db0f33fc422103665a"
+        "commitment": "d641f06c2ca614ff6f6d3e21e6f5d7dcd6b36a0e2e2722e4b5eef8d50845bf08",
+        "nonce": "2db49d7d10128fc2d0f0620e2c00260039723835ac123e45c88976299d4e9881"
       }
     },
     {
@@ -58,8 +58,8 @@
       "sha256": "c617d940b1087c867d6be39cc01bf9e97115bb56513e47da58b25fe44722a89e",
       "bytes": 18,
       "zkp": {
-        "commitment": "ebcd24067fd17718088cbf82514171c573037f248bbec927ff707b6d1770bd0c",
-        "nonce": "8a0f6b055d76eaf586eeb2362dc55906242df1bb2abca568538e304b4606dc91"
+        "commitment": "38881754bbe24ab30e06944604aa92e134c6c241004c7cde13958e50b50539ce",
+        "nonce": "16199582458fd6ac2d9201f81ba9e95f19e472472b9635ac65b600eeb4d0d104"
       }
     },
     {
@@ -67,8 +67,8 @@
       "sha256": "f2ce11dfffeeda94d0b80b44ff5c25778065e7691cdb2b972cc3803211fca880",
       "bytes": 3262,
       "zkp": {
-        "commitment": "ac435531f4e3aa3d0aac51b973642f383c4142bb29d8a073a4784fd502b64bf2",
-        "nonce": "65ef3bea5c1be2f8ec58976bfeaf0b9d1981d389ceb46cb8b23e0bc6b312db16"
+        "commitment": "e511012fb7185ecf533ff451e660f835a359efdf417f5f36496c5d9560b3b936",
+        "nonce": "2f4a9ae6b0d2cc65277ead2249614f4118bf6722f58fdb2ee86c0bbbd4cfb264"
       }
     },
     {
@@ -76,8 +76,8 @@
       "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
       "bytes": 710,
       "zkp": {
-        "commitment": "5c6a6ec9efbf88201472a35da3802e073fe1bd2a866dde02822b3e6ff350b1e9",
-        "nonce": "6b8431a743c733d84f8584bccfc5ec8860b61ab2b3997f654a42c86d1b1f4a65"
+        "commitment": "c07cd7911a695bef74e4d05e775bae8a66a212d6834fbf53460b462eb4f63dcf",
+        "nonce": "1a75ecacb136d9051ffbac728526be281fdea311519c32c00a7bf97f0b9fdd09"
       }
     }
   ]
