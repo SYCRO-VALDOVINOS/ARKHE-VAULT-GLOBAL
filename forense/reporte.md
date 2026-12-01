@@ -1,9 +1,9 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA [PROPUESTA] -->
 # Reporte Forense
 
-- Fecha: 2026-12-01T18:23:02.654037+00:00
+- Fecha: 2026-12-01T19:37:33.084542+00:00
 - Seudonimo: ARKHE-VALDOVINOS
-- Archivos: 36
+- Archivos: 43
 
 - `4aeb2026b833390de5ea894c11a30b81a27bf6c25d9b365bb0fe7d9d93ec4463` .github/CODEOWNERS
 - `389c8eeb4506864cc8f2003652f59509554ec9fc04cbe40387f171bf7ce0b21b` .github/FUNDING.yml
@@ -14,7 +14,7 @@
 - `a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963` .github/workflows/guardian-01-opsec.yml
 - `dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c` .github/workflows/guardian-02-integridad.yml
 - `71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882` .github/workflows/guardian-03-legal.yml
-- `862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793` .gitignore
+- `abc3355fb8281bad669ffb1dee09ed6c2e51412dd4c6dff9879aa2bbdde5c264` .gitignore
 - `e5b703f9362f59c2a224529e4c2088075057153624e47d4bc64e8b38036a3b12` .gitleaks.toml
 - `8ee302a16138590e0d5531efc05a1579f2d8e020fb8b76e78f37870d66a592dc` CITATION.cff
 - `d39ff7969f24c292327bf68dd714f01e558e220393e6fae05f6aaeb365edbeed` CODE_OF_CONDUCT.md
@@ -38,6 +38,13 @@
 - `8dee796cb829c282b2fc991cdb5dc9426af5cbb19adb3580bc8200cc3f04b27f` ml-kem.py
 - `b2f9210dbc7f977840d92fa20b72dd529eb136ab720da0896aa32457bd1204ba` requirements.txt
 - `f3926dbff139021f4d02006864189598b956993067dc7ffe085b5dd7c292ebcc` setup.sh
+- `485ebf009e7c8ad1f583124bf21bdde8612b9d44b903e3073f0dc41d1014590e` src/core/ArkheDAO.sol
+- `ed760297145b0541563623e8ea7488bf1a73c258510aef4b9cfa1dcf7d4a223d` src/core/ArkheLicense.sol
+- `550922e86105009277fff0ec22ca5acd8c74d7c2163a392f4d672f66825a1b10` src/crypto/pqc_vault.py
+- `e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900` tests/test_dao.py
+- `e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900` tests/test_license.py
+- `a344e9058fb74d30236821366b5bbdb2e8d0bd0902c03f4de19d50e1d59af466` tests/test_pqc.py
+- `e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900` tests/test_solidity.py
 - `7eedf1da2b45bca7b28bf75bcc30121b375cbf01565a1b3206c127e105b86ba1` tests/test_verificador.py
 - `e39a6f822b0a685095d12b8abc2be9604e8b0debbf4ab3fcc53115780fbb7eaf` web/index.html
 - `339504c40fd9f3b8fe2b200c63e748c6bc2a601662712db110bda26b7d273013` zkp_commitment.py
