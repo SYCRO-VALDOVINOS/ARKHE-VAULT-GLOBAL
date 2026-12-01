@@ -1,11 +1,11 @@
 # Reporte Forense
 
-- Fecha: 2026-12-01T00:03:21.661326+00:00
+- Fecha: 2026-12-01T00:06:16.566894+00:00
 - Seudonimo: TU-SEUDONIMO-REAL
 - Archivos: 8
 
 - `b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b` .github/dependabot.yml
-- `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` .github/workflows/guardian-01-opsec.yml
+- `a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963` .github/workflows/guardian-01-opsec.yml
 - `dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c` .github/workflows/guardian-02-integridad.yml
 - `71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882` .github/workflows/guardian-03-legal.yml
 - `862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793` .gitignore
