@@ -4,9 +4,10 @@ jobs:
   header:
     runs-on: ubuntu-latest
     steps:
-            - uses: actions/checkout@v4
-        with: {fetch-depth: 0}
-            - name: Exigir header CC BY-NC-ND + 51/49
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Exigir header CC BY-NC-ND + 51/49
         run: |
           git diff --name-only origin/${{ github.base_ref }}...HEAD > /tmp/files.txt
           python3 - << 'PY'
