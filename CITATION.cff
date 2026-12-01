@@ -1,18 +1,16 @@
 cff-version: 1.2.0
-message: "Si usas este software, citalo asi."
+message: "Si usas este protocolo en tu investigación, por favor cita:"
 authors:
-    - family-names: VALDOVINOS
-    given-names: ARKHE
-    alias: ARKHE-VALDOVINOS
-title: "ARKHE-VAULT-GLOBAL"
-version: 1.0.0
-date-released: 2026-11-30
+  - family-names: "Valdovinos"
+    given-names: "Marco Antonio"
+    alias: "ARKHE-ZERO"
+    affiliation: "ARKHE-VAULT-GLOBAL"
+title: "ARKHE-VAULT-GLOBAL: Protocolo de Atribución Humano-IA (51/49) con Criptografía Post-Cuántica"
+version: 3.0.0
+date-released: "2026-12-01"
 url: "https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL"
-repository-code: "https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL"
-license: CC-BY-NC-ND-4.0
-keywords:
-    - did
-    - opentimestamps
-    - post-quantum
-    - forensic
-    - attribution
+license: "CC-BY-NC-ND-4.0"
+identifiers:
+  - type: "doi"
+    value: "pendiente-ots"
+    description: "Sello de tiempo anclado en Bitcoin (OpenTimestamps)"
