@@ -1,0 +1,5 @@
+[allowlist]
+description = "DID es publico, no secreto"
+regexes = [
+  "did:key:z[0-9A-Za-z]+"
+]
