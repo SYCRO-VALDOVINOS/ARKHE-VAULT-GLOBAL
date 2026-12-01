@@ -1,8 +1,8 @@
 # Reporte Forense
 
-- Fecha: 2026-12-01T02:41:13.132205+00:00
+- Fecha: 2026-12-01T02:48:11.005850+00:00
 - Seudonimo: ARKHE-VALDOVINOS
-- Archivos: 33
+- Archivos: 34
 
 - `4aeb2026b833390de5ea894c11a30b81a27bf6c25d9b365bb0fe7d9d93ec4463` .github/CODEOWNERS
 - `389c8eeb4506864cc8f2003652f59509554ec9fc04cbe40387f171bf7ce0b21b` .github/FUNDING.yml
@@ -30,6 +30,7 @@
 - `3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680` arkhe_vault/verificador.py
 - `3ea0f07d543621c24a2764cf8ad166fbe514ef1822288809c7be38061f37d6ba` docs/LEGAL-BERNA.md
 - `4bd6e87bfff82b283db71a57b5aa6928c5e11a6172f8bf84bf8f1f87ce240ba0` docs/README.md
+- `f1b2ddea53b8ab76e76a224da7284a51ea7abede7eabaa00069a0609fab6b901` docs/VERIFICAR.md
 - `96cad28961ff652676ffd5462e8f40885f9d4685ee6ba2c90a2c985adf3464fe` ml-dsa.py
 - `8dee796cb829c282b2fc991cdb5dc9426af5cbb19adb3580bc8200cc3f04b27f` ml-kem.py
 - `b2f9210dbc7f977840d92fa20b72dd529eb136ab720da0896aa32457bd1204ba` requirements.txt
