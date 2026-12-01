@@ -1,3 +1,4 @@
+// ARKHE-VAULT-GLOBAL | SYCRO-VALDOVINOS | 51% Humano / 49% IA | CC BY-NC-ND 4.0
 // SPDX-License-Identifier: CC-BY-NC-ND-4.0
 pragma solidity ^0.8.0;
 contract ArkheDAO {

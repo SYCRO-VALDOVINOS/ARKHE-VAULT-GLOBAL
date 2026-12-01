@@ -1,3 +1,4 @@
+# ARKHE-VAULT-GLOBAL | SYCRO-VALDOVINOS | 51% Humano / 49% IA | CC BY-NC-ND 4.0
 import sys, pathlib, pytest
 # Añadir la ruta absoluta al src/crypto
 sys.path.append(str(pathlib.Path(__file__).parent.parent / "src" / "crypto"))

@@ -1,3 +1,4 @@
+# ARKHE-VAULT-GLOBAL | SYCRO-VALDOVINOS | 51% Humano / 49% IA | CC BY-NC-ND 4.0
 import sys, pytest
 
 if sys.platform == "android":
