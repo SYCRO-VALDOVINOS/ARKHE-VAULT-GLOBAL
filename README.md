@@ -1,26 +1,73 @@
 # ARKHE-VAULT-GLOBAL
 
-Repositorio de evidencia y trazabilidad.
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![License](https://img.shields.io/badge/license-CC--BY--NC--ND--4.0-blue)
+![GPG](https://img.shields.io/badge/GPG-ARKHE--ZERO--SIGN-black)
+![OTS](https://img.shields.io/badge/OTS-Bitcoin-orange)
+![Pages](https://img.shields.io/badge/Pages-Live-success)
+![Termux](https://img.shields.io/badge/Hecho_en-Termux-000000)
 
-**Seudónimo:** ARKHE-VALDOVINOS
-**Gobernanza:** 51% Humano / 49% IA [PROPUESTA]
-**Licencia:** CC BY-NC-ND 4.0
+**Sellar autoría sin revelar identidad. 100% desde teléfono en Termux, sin PC.**
 
-## Verificación
+51% Humano / 49% IA [PROPUESTA]. No soy abogado. Borradores para validación de abogado.
 
-1. `sha256sum -c forense/traceability.json.sha256`
-2. `gpg --verify forense/traceability.json.sig forense/traceability.json`
-3. `ots verify forense/traceability.json.sha256.ots`
+Autor: Seudónimo ARKHE-VALDOVINOS | DID: did:key:z6Mkjxj... | GPG: ARKHE-ZERO-SIGN
 
-No soy abogado. Borradores para validación de abogado.
+## Links
 
-## Por qué importa
+| Recurso | Link |
+| --- | --- |
+| Web | https://sycro-valdovinos.github.io/ARKHE-VAULT-GLOBAL/ |
+| Release v1.0.0 | https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL/releases/tag/v1.0.0 |
+| Verificar | docs/VERIFICAR.md |
+| Legal Berna | docs/LEGAL-BERNA.md |
+| Roadmap | ROADMAP.md |
+| IPFS | QmT62L1mmjCv2QEQWDgqSPVYVW1cmTMtiUZxXbbFmgAn5c |
 
-Si te copian tu trabajo, ¿cómo pruebas que es tuyo?
-ARKHE-VAULT-GLOBAL te deja probar que tú publicaste primero, con DID + GPG + OTS en Bitcoin, sin revelar tu nombre real.
+## Cómo verificar sin llave privada
 
-## Para quién es
+    gpg --verify forense/traceability.json.sig forense/traceability.json
+    sha256sum -c forense/traceability.json.sha256
+    ots verify forense/traceability.json.sha256.ots
+    gitleaks detect --source . --config .gitleaks.toml
 
-- Creadores que quieren proteger su obra
-- Auditores que quieren evidencia
-- Devs en Termux que quieren sellar desde el teléfono
+Debe decir: Good signature, OK, Success o Pending, no leaks found.
+Detalle completo en docs/VERIFICAR.md
+
+## Qué tiene
+
+| Módulo | Archivo | Estado |
+| --- | --- | --- |
+| Forense | forense/traceability.json + .sig + .sha256 + .ots | Sellado |
+| Cripto PQC | ml-kem.py ML-KEM FIPS 203 + ml-dsa.py ML-DSA FIPS 204 | Demo + interfaz real |
+| ZKP | zkp_commitment.py | Commitment sin revelar secreto |
+| Orquestador | arkhe_orquestador.py | Genera traceability |
+| Verificador | arkhe_vault/verificador.py | Verifica sin llave privada |
+| Docker | Dockerfile + requirements.txt | Listo para ghcr.io |
+| Tests | tests/test_verificador.py | test_zkp OK + test_hash OK |
+
+## Gobernanza
+
+51% Humano: ARKHE-VALDOVINOS, dueño de visión, dirección y decisión final.
+49% IA: Arquitecto / herramienta, propone código, verifica, no decide.
+IA no es coautora, es gobernanza algorítmica propuesta, no coautoría.
+Detalle en GOVERNANCE.md
+
+## Legal
+
+Licencia: CC BY-NC-ND 4.0
+Convenio de Berna: 181 países, obra protegida desde que se crea.
+Prueba: GPG + DID + OTS en Bitcoin + IPFS.
+Detalle en docs/LEGAL-BERNA.md
+No es garantía de millones ni de victoria legal. Requiere validación de abogado.
+
+## Contribuir
+
+Lee CONTRIBUTING.md + CODE_OF_CONDUCT.md
+Usa plantilla de Issue y PR. No subas llave privada, token, INE, selfie, email personal.
+Cita con CITATION.cff
+
+## Hazaña
+
+Hecho 100% desde teléfono en Termux, sin PC, sin Docker, desde Lerma / Toluca.
+git, gh, gpg, ots, gitleaks, python, tor - todo en Termux.

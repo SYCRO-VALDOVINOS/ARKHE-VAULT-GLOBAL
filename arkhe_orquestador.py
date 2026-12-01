@@ -44,6 +44,7 @@ def main():
         r = subprocess.run(["gpg","--batch","--yes","--pinentry-mode","loopback","--detach-sign","-u",gpg,"-o",str(out / "traceability.json.sig"),str(out / "traceability.json")], capture_output=True, text=True)
         log(f"GPG: {'OK' if r.returncode==0 else 'FALLO '+r.stderr[:200]}")
     md = f"# Reporte Forense\n\n- Fecha: {trace['timestamp_utc']}\n- Seudonimo: {pseudo}\n- Archivos: {len(files)}\n\n"
+    md = "<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA [PROPUESTA] -->\n" + md
     for f in files: md += f"- `{f['sha256']}` {f['path']}\n"
     (out / "reporte.md").write_text(md)
     log(f"Listo: {out}/traceability.json")
