@@ -1,9 +1,9 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA [PROPUESTA] -->
 # Reporte Forense
 
-- Fecha: 2026-12-01T19:23:12.486751+00:00
+- Fecha: 2026-12-01T19:37:33.084542+00:00
 - Seudonimo: ARKHE-VALDOVINOS
-- Archivos: 48
+- Archivos: 43
 
 - `4aeb2026b833390de5ea894c11a30b81a27bf6c25d9b365bb0fe7d9d93ec4463` .github/CODEOWNERS
 - `389c8eeb4506864cc8f2003652f59509554ec9fc04cbe40387f171bf7ce0b21b` .github/FUNDING.yml
@@ -14,13 +14,8 @@
 - `a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963` .github/workflows/guardian-01-opsec.yml
 - `dc099c16d31d8b2526c98b9343aa1d31c442001020b3332c0a981d08a2153b0c` .github/workflows/guardian-02-integridad.yml
 - `71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882` .github/workflows/guardian-03-legal.yml
-- `862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793` .gitignore
+- `abc3355fb8281bad669ffb1dee09ed6c2e51412dd4c6dff9879aa2bbdde5c264` .gitignore
 - `e5b703f9362f59c2a224529e4c2088075057153624e47d4bc64e8b38036a3b12` .gitleaks.toml
-- `3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd` .pytest_cache/.gitignore
-- `37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4` .pytest_cache/CACHEDIR.TAG
-- `73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad` .pytest_cache/README.md
-- `bdd8c7941bcf7a61bcb6287951e5a195481dff39e1a6a855032253e14f8de89d` .pytest_cache/v/cache/lastfailed
-- `112bbbf2a6224c05feb29ecc7009317f6b4ada9b0caccc1e2d7d16a96801f8af` .pytest_cache/v/cache/nodeids
 - `8ee302a16138590e0d5531efc05a1579f2d8e020fb8b76e78f37870d66a592dc` CITATION.cff
 - `d39ff7969f24c292327bf68dd714f01e558e220393e6fae05f6aaeb365edbeed` CODE_OF_CONDUCT.md
 - `88bf677719340e019c01c0e97e32432d058b0ef3ffb9a4b61ae6543dfe1ee52c` CONTRIBUTING.md
