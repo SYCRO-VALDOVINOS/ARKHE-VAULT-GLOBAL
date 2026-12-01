@@ -1,11 +1,7 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA [PROPUESTA] -->
 # Reporte Forense
 
-<<<<<<< HEAD
-- Fecha: 2026-12-01T17:46:12.664420+00:00
-=======
 - Fecha: 2026-12-01T19:37:33.084542+00:00
->>>>>>> origin/main
 - Seudonimo: ARKHE-VALDOVINOS
 - Archivos: 43
 
