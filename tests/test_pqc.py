@@ -1,6 +1,13 @@
-import sys
-sys.path.append('src/crypto')
-from pqc_vault import encapsular_secreto
+import sys, pathlib, pytest
+# Añadir la ruta absoluta al src/crypto
+sys.path.append(str(pathlib.Path(__file__).parent.parent / "src" / "crypto"))
+
 def test_pqc():
-    res = encapsular_secreto("ARKHE")
-    assert res["ciphertext_pqc"] is not None
+    try:
+        from pqc_vault import encapsular_secreto
+        res = encapsular_secreto("ARKHE")
+        assert res["ciphertext_pqc"] is not None
+    except ImportError:
+        pytest.skip("liboqs no instalado, saltando test PQC")
+    except Exception as e:
+        pytest.fail(f"Error en PQC: {e}")
