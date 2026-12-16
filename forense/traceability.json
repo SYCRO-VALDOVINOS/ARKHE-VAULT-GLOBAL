@@ -3,396 +3,747 @@
   "org": "SYCRO-VALDOVINOS",
   "seudonimo": "ARKHE-VALDOVINOS",
   "did": "did:key:z6Mkjxj...",
-  "gobernanza": "51% Humano / 49% IA [PROPUESTA]",
+  "gobernanza": "51% Humano / 49% IA",
   "licencia": "CC BY-NC-ND 4.0",
-  "timestamp_utc": "2026-12-01T20:41:27.620330+00:00",
-  "total_archivos": 43,
+  "timestamp_utc": "2026-12-16T18:24:23.561124+00:00",
+  "total_archivos": 82,
   "archivos": [
     {
       "path": ".github/CODEOWNERS",
       "sha256": "4aeb2026b833390de5ea894c11a30b81a27bf6c25d9b365bb0fe7d9d93ec4463",
       "bytes": 173,
-      "zkp": {
-        "commitment": "55f71276add1124968807792896fdf698900f13ab7642d985c395448fc14be64",
-        "nonce": "8683d17a9228dcf7f67b97c4444a3440f389cbeb79c6f6700b0e2a204af409e6"
+      "commitment": {
+        "commitment": "3e2b44e05b08bd7a6a5f505844e99401123f17e0fd35de90b6892898fce68ccd",
+        "nonce": "ad93d2a052b6049cb0adeb28158a4bf360653606f0ad21b71ce44b74b0c5ac96"
       }
     },
     {
       "path": ".github/FUNDING.yml",
       "sha256": "389c8eeb4506864cc8f2003652f59509554ec9fc04cbe40387f171bf7ce0b21b",
       "bytes": 115,
-      "zkp": {
-        "commitment": "faa383a9d4e62c95055f1f465b24da849acb576c834bd120a132d952f6638c42",
-        "nonce": "53bca31a217acd71ea424295491309dd194c7286be58a5170da6516f5e6a5f90"
+      "commitment": {
+        "commitment": "429c061ef5a283c3e1ad3c710b20afae178389838ae803d71e17807170c19fdb",
+        "nonce": "b07809c06bfb25d4e12cc239027e8cf607c241752468e805d3d0ecadc12f4632"
       }
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
-      "sha256": "5e0422fb7a9500bf59f2c3602c0e5d1b75e5e352721dde742c2181d4d4478676",
-      "bytes": 334,
-      "zkp": {
-        "commitment": "bb428f86c9c0869ff95e3088fd028d2a60049a9958934f7095aead94aec3a8e6",
-        "nonce": "3f0c22fb2467c34368ce8d1f21810381db62b49ff86923f3f334e6be9c10bdd6"
+      "sha256": "c8e11886f41e86c98664ea75410c265add2f222337e7bec7bcce62d9654e2a4b",
+      "bytes": 402,
+      "commitment": {
+        "commitment": "3c912d73f5116330e2acb99acd84083dfe8898e8d710edf7ffced376e9285c0c",
+        "nonce": "ae8e300b696e7f02ff8717cd407ef5e487a8602a5ba61abd54d974e9c571290a"
       }
     },
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
-      "sha256": "84742fde767a441fc3a02f055bdf5540b0629cb8d52885fd9a1133630bac852a",
-      "bytes": 455,
-      "zkp": {
-        "commitment": "dee3e346520c06897c7f14810d6f52ad7ba636c6649eba4ec0d356b4aab6f762",
-        "nonce": "8f66c917346495610decc6e41d63a81b11e62604e8d11eeb554198113b828b5e"
+      "sha256": "d3dae6bcd35f284da71b067e43754a910faa211c3c2d88754484a6bb421847ad",
+      "bytes": 523,
+      "commitment": {
+        "commitment": "fe1afa1a1ff41e9b31f55c2e9917dd71304ffbb91b505571bda7d1e5b950a3fe",
+        "nonce": "25a9798e8526801ec09022174c541f05608d5684713bb98990981f0e25c23349"
       }
     },
     {
       "path": ".github/dependabot.yml",
       "sha256": "b1b09e024d3edcb7583cb62adb05eb516bc387310128429f8eaaa2464cd9cd1b",
       "bytes": 201,
-      "zkp": {
-        "commitment": "9a949af53342efbc24cf16b560243f7f3de46a62a3185ca1514fef4745ab3b70",
-        "nonce": "a13dc1e62ac202f844bea6aa5709c042ddfba8ab60ae0ad90ce7b9719ea17e05"
+      "commitment": {
+        "commitment": "714ad4e1edaf2f93b648decec5ff3c4e64c0927def234e36f74e9a95b9906875",
+        "nonce": "ec2386476c2645b6bb93afbdd50cba1ffa721f137014bfebf3e5831aa3d2ffae"
       }
     },
     {
       "path": ".github/workflows/codeql.yml",
       "sha256": "8eb42065477ecc1d68c28b3c2996251b691721928085347c793bc2ddaf3ced09",
       "bytes": 323,
-      "zkp": {
-        "commitment": "49022dc36b2a8ab75f029f407ccbf28d0b258752eb011a15b0ceee8cdc6e4b01",
-        "nonce": "dd42400cceb852803bffe0209876986fe6d9e868ded1b9c3c33b435d7e93e95f"
+      "commitment": {
+        "commitment": "387392c88e40f412438c175ad710ab58958819653603fc235aff4b09d57f40ed",
+        "nonce": "9a9df67bc4b7ee53e18731b423db6f09efd920c4d5994799d4c4decf5d59abba"
       }
     },
     {
       "path": ".github/workflows/guardian-01-opsec.yml",
       "sha256": "a299aa569b67e0e5b1aa637363f20b52d31e7f8cfa1b56d419a3e0b2a3599963",
       "bytes": 811,
-      "zkp": {
-        "commitment": "f1e9c897416f89c3092a40f98105d36beee44941d135d0e4262dccdc4f34362e",
-        "nonce": "1ef5191a57117ee9d27da98f235f936e1e87af4fbc6502fdab23831c88562d33"
+      "commitment": {
+        "commitment": "14eee8ca9fb1a2eebda2678a90168326a535818590c97dc8e0f9d219bfcc9ab2",
+        "nonce": "dbffbf10a19024757b1554d348e83d428a20c2bad81a91853b579f0e599ba643"
       }
     },
     {
       "path": ".github/workflows/guardian-02-integridad.yml",
       "sha256": "14c2d406cfc3767a6343a5f1dad1ab256f63b4eeedaf6bc047d8b07d8c8988fd",
       "bytes": 634,
-      "zkp": {
-        "commitment": "f91addb51fd26eba057d88806498636487cc0225d5bbfeb15bea0e0e25249a35",
-        "nonce": "411abde14415cde129150a689266d4bc020f08d12b21d0ae4363eeee41757613"
+      "commitment": {
+        "commitment": "b9c374e29f54b2ed34278a42864afa48cb0654faf9ba6163066a31484db3372f",
+        "nonce": "f13b2b58624bb1705d9f9172bf0db1ffdea2c5df04de180a6021f270953ca4d5"
       }
     },
     {
       "path": ".github/workflows/guardian-03-legal.yml",
       "sha256": "71f47af2bf0f8028579b486ec0904a9be1010f581ccdf5cedf56f983536a5882",
       "bytes": 850,
-      "zkp": {
-        "commitment": "9a2dc9fd8cce52ee88c37400eab12b3b97ff357833507544bd1cbb21e135d3b9",
-        "nonce": "ce55425ecc66e6168824c3e1c5359d185572153e2774a2bf52b49cac1993e075"
+      "commitment": {
+        "commitment": "d37a2f9bd208063b70a23c651938e374c499f31bf2b2f88999607f7e2b6592c0",
+        "nonce": "2190c0b3740ad03062a8c9a1e0cd11498632a042ec7c436a9284de177e3cebf7"
       }
     },
     {
       "path": ".gitignore",
-      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
-      "bytes": 19,
-      "zkp": {
-        "commitment": "9acc7385e94ca229d8095bb7fde2a3d4a16a365529ad2410f682fa9ca2c68b28",
-        "nonce": "646c01eb06510dad8b6169f3762fac8ea8a9664e214bfb869c47cda9c6a509d1"
+      "sha256": "a4a4ccfb1c476b2ea364bd5335f792f2fd325c516436d23e5c25ef4529de3b40",
+      "bytes": 62,
+      "commitment": {
+        "commitment": "fc5462ba17c1c678fc198c0704ae7f3e5bd17c286cf7e8f9a22d9a5ef9ee0746",
+        "nonce": "334e170f49d092fa1a58ffdd98850f3c205430484c6020455f0a190a5327721e"
       }
     },
     {
       "path": ".gitleaks.toml",
       "sha256": "e5b703f9362f59c2a224529e4c2088075057153624e47d4bc64e8b38036a3b12",
       "bytes": 95,
-      "zkp": {
-        "commitment": "eba069c68536fad0a5637d1cac66f26b1397c83efe6d9d06dc2677c3e7f55aa7",
-        "nonce": "6867957396edbb2cd279981fc35a3d2f631247e805061ad69407e039f90b50f2"
+      "commitment": {
+        "commitment": "26d4c06f86da91053b2f9bf936bfda206787c28d123ae4e931012793c95abe8d",
+        "nonce": "d6d87dadc095ab3b7925d50851a087be0193def1f5ccfc4c55267f017f19292d"
+      }
+    },
+    {
+      "path": "AUDITORIA-VAULT-STATE.md",
+      "sha256": "efda96ae20e3652f4ba3e86f49b980bb2538b490c6a029f20f616da708336567",
+      "bytes": 948,
+      "commitment": {
+        "commitment": "4776c08367aefea4527685543ce2338228652080a7e3fc2271a58fd97a67b36a",
+        "nonce": "5965911b4f760692235d5aa97f2c8d2c7583bb8aa7976c6659295dd32c565c4e"
       }
     },
     {
       "path": "CITATION.cff",
-      "sha256": "8ee302a16138590e0d5531efc05a1579f2d8e020fb8b76e78f37870d66a592dc",
-      "bytes": 590,
-      "zkp": {
-        "commitment": "09a0f90c63ea4ba8708c91477813a996f5bd86eade5a466cdb71540fb0243342",
-        "nonce": "53ba209381ce584948fa03e633cfba4a755c1869fdd78844a708a086af3c6d5c"
+      "sha256": "71ca7c3c4bdb2439914248653b943ac6a532bceb02063fc8dc7797076827bc0b",
+      "bytes": 542,
+      "commitment": {
+        "commitment": "713be90b328e989fce78aea8ec8e0a342a9684bc30747b21d21f09e2369a1b93",
+        "nonce": "8087a310a1f6dc8c385b0203d87c2cc6a81d84b43d6707b55ca20c087693e1c7"
       }
     },
     {
       "path": "CODE_OF_CONDUCT.md",
-      "sha256": "d39ff7969f24c292327bf68dd714f01e558e220393e6fae05f6aaeb365edbeed",
-      "bytes": 527,
-      "zkp": {
-        "commitment": "1debf07cbf52a2e55734b31de91bfc0d3b7cb950312f88d0ae2251493df9f745",
-        "nonce": "fea572a7cfbb0aea919679043424c537b0f082e149a2f9acc2140a102830f6f4"
+      "sha256": "3e4c5c5158702ac3c57e06d558a39420be1fae0d459bb49af065a983c76790bf",
+      "bytes": 595,
+      "commitment": {
+        "commitment": "7dca242ded1e8c41ed25415e74786bb38bd80d8262bb977c73244fa2eaf013fb",
+        "nonce": "41800a83594fc0f9b69043543fbdff77c47e7e9d083fe6a23c2a062fea419cbb"
       }
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "88bf677719340e019c01c0e97e32432d058b0ef3ffb9a4b61ae6543dfe1ee52c",
-      "bytes": 356,
-      "zkp": {
-        "commitment": "12c8aee7bd71361853e18913b15bbf5f185f11ade7db1bb5c687bf5e72ce8fe2",
-        "nonce": "ae197dc197e27f29a97a18f7afeeeb7b729e2c3537f59eceb3c228b0e4e1fd0f"
+      "sha256": "d45e7d97158c68267ba0a9ecc3a779bf0347c1e842fce5e42f6671f2f03fb687",
+      "bytes": 424,
+      "commitment": {
+        "commitment": "9f1f976abb8eabd6693f465c67b0afa2a9b94cdab93e1767d018ae7959eca96a",
+        "nonce": "4cc3c779df4de36b2f579395bc13797e553d6cb6d394890930c5421094286e2c"
       }
     },
     {
       "path": "Dockerfile",
       "sha256": "23f26f8b6018b39655a0fecac1cd8ba5f3a7360f83456c4e29245e794430f189",
       "bytes": 169,
-      "zkp": {
-        "commitment": "0f722fc06d81fc7aefc88c384fcfea1109df57dc6f1234dedb8d9707c5d2ea4f",
-        "nonce": "27dd3e03862e43203144b9afa2c7b3df7739bb0f6763fa6131b9dfce8a721ce3"
+      "commitment": {
+        "commitment": "a3325141adc30b395cfdc6107e6b14a42837b4fe0aea8fab16951a0cc3873a10",
+        "nonce": "83ec0def56ea6c6b8e2eb3f3fb660c2cc20a2f729b2fae6c759528e928354f48"
       }
     },
     {
       "path": "GOVERNANCE.md",
-      "sha256": "ea20c688894964adc46e248772345369aa02db115e8b6b730355ae9311005d7a",
-      "bytes": 707,
-      "zkp": {
-        "commitment": "965023d57f8047c09984f5bd9820e68caa882bf2286648d4e598d2e17f61f458",
-        "nonce": "20c163324171a9450b4973f21c322584f3d847b345b948c25d17e50880d9fb30"
+      "sha256": "207d49042c0d3a4560f852cbee15ea0eb2912abb82d26d36be9cf7e839d3ee02",
+      "bytes": 775,
+      "commitment": {
+        "commitment": "02f2bf7db61ccc87e3ef933eaa215efda8b914352e434fa3397397a5a9bbdbb1",
+        "nonce": "ddc8e2f2a46e47ba145b548000bb696a4d96fb970253858085cd38f5242efb55"
       }
     },
     {
       "path": "LICENSE",
       "sha256": "bb4d39e29583e69ee8428d33b37b10dcbd1b1107d52e089f3a5f55b5fa8a1781",
       "bytes": 347,
-      "zkp": {
-        "commitment": "b1467d0c850fabeed3303f6d69878ae659d988af18f94a8e60668349d86feb76",
-        "nonce": "a99786ffcf3556126bf3016ca5bbe5627711c886faa92fefe66027634c3c61a5"
+      "commitment": {
+        "commitment": "9902c4f6b7757018e83b7647cf1114e2ca66fa3b4846de3aa2cd6013fc235907",
+        "nonce": "82f05b891634cc43f7e910235b827a533dff16d40d644ea2bec920ee68ceca4d"
+      }
+    },
+    {
+      "path": "MANIFESTO.md",
+      "sha256": "9fb16d2f37b3516ad4786171a8a9ae34bec34e00949ddc0dc9a475abb41b634d",
+      "bytes": 1546,
+      "commitment": {
+        "commitment": "fbac8cafffc8fd898598d5aefaef7e28222df449ffcace1bb754d8b4c63bd886",
+        "nonce": "5bc58969f93547e671127dd137b997f0436b99470f6f87c3ef2fedec534e7e39"
+      }
+    },
+    {
+      "path": "MANIFESTO.md.ots",
+      "sha256": "fc64d819e1e8f73bf15cea6ffe21b687467d2051cb5ba722bceabc1c8fbcd0b6",
+      "bytes": 1120,
+      "commitment": {
+        "commitment": "f6d2473d4557d2067b032cccaa7e0964a999c9bb5b943e33d35493aac2f4c662",
+        "nonce": "4003a4893fdbc4a8c830a58183df438aa3c5edee8551d83663bb5f2f64866746"
+      }
+    },
+    {
+      "path": "MANIFESTO.md.sha256",
+      "sha256": "9451e8017ce75780047f036d6737cb37ed451a8e464213972f4e07849f4427db",
+      "bytes": 79,
+      "commitment": {
+        "commitment": "e40dee1964afd8e79fd55cf1f469bf20dab23522f0b4275614d4c84acb2ab306",
+        "nonce": "b1f1bc97ca59fa05fe60bd3d3ba2bff38d0f86f67672d70218419a0159564770"
+      }
+    },
+    {
+      "path": "MANIFESTO.md.sig",
+      "sha256": "6de43ab6d8f165b888935c1ce1cc579d7b86ed3786d41cc75ab7fb1f475b276b",
+      "bytes": 265,
+      "commitment": {
+        "commitment": "5fadb90854ffce02ac3047e2440ab5d09abf1c0f9562dff112bd61963f567d68",
+        "nonce": "61b309ae15f878a49db3c8250ffc23b05094497718af2371d73cb4edd26944fb"
       }
     },
     {
       "path": "NOTICE",
       "sha256": "a6858911a920786996b18a209fe59cad2c5e17e084a6a08fa60c8875f28f5bf3",
       "bytes": 444,
-      "zkp": {
-        "commitment": "e172cec15f38da7a8e3ee3b34a21faa54a812938d7d1b45a8a03072b916d91dc",
-        "nonce": "4738590bbb2c768484de02a733a98502b73e6a71524ea31476d377c20dc2f34f"
+      "commitment": {
+        "commitment": "4daae15f48b44ec20f5d7b4cca54d3d0bd196cc5caf753abf7c120c0559b8076",
+        "nonce": "31ba518b54a1df8f9d60f37e5331a7c8b910c45a7e8e5419df433b129c3e6d55"
       }
     },
     {
       "path": "README.md",
-      "sha256": "c78e76e93f9139a8e51f9c677d3498e4341115291029c85709b6615a07598387",
-      "bytes": 2803,
-      "zkp": {
-        "commitment": "ad9ce355445e1d838864365b161cfad05f3ec1eb0fbda5e55e553921b6da5fae",
-        "nonce": "b1b235db896a3a38bc1af6abfb19200b2be4bf10da43c43966b32d6dbf22da7d"
+      "sha256": "2f9afa32755b3c2bb5e3eb0d946a3bcd1f6e9edfece0f2bce26ddc210e5b9895",
+      "bytes": 2903,
+      "commitment": {
+        "commitment": "b25fbe9659cb4beef7e98b3ce9c11e95b015d6841595c2299994288819ed1fc8",
+        "nonce": "cb5ebacc4a62a300fcc15c1a2c4b7cc6cc16ad99701769d5a47c3a2d7d8eb2b2"
       }
     },
     {
       "path": "ROADMAP.md",
-      "sha256": "e52b79417328504b7ac3f85aeeff94b68406f9318cd8001bd8cb0b5630028121",
-      "bytes": 735,
-      "zkp": {
-        "commitment": "67fab7f3e3104c1b661955225abbbc5adb1903edca57a5f6f799f284f544f081",
-        "nonce": "8b1b3c4ebe7adc629a0ce24eae74a9573419b39e54f9b9b91aba6c151e128b9a"
+      "sha256": "475a59274aaf501f46c435b9087419c9bdc4998a86d9ce777e81051f240219b7",
+      "bytes": 803,
+      "commitment": {
+        "commitment": "658e55d3ac574aee824ec91d03034eaec0aab78573212b839532aeba8499ddfa",
+        "nonce": "2cdb6b69c0ea95a1b950c840ceb4c57f0607748fded569d83ddbb97aa4c40b7d"
       }
     },
     {
       "path": "SECURITY.md",
-      "sha256": "d62d0cbc0ac71cbf7d174313b1009f63c314ab8d3191bb0ab426184fa9fffcf3",
-      "bytes": 341,
-      "zkp": {
-        "commitment": "dc6e59b01f18deb6f8fce5412e1cab49894ac5ed717c2ec4c13334e54188d600",
-        "nonce": "6f4234ee25a9413a3a6026900ac1c953208b9cdb800ea7d705f26e98618c8791"
+      "sha256": "66331caa830b471a55f73670c95687471f4ae11b853153d1c20552d3e08adcf4",
+      "bytes": 409,
+      "commitment": {
+        "commitment": "b77f065cee44ef4f51de0ad64a7d0d5e7af04921e1d49a662a896d0ec23c86e5",
+        "nonce": "7dda93946c92eeb5fc1281890653a84974ada232a23789030be2098a5eae40fd"
       }
     },
     {
       "path": "SUPPORT.md",
-      "sha256": "8970deabbfa5322639bdab24d645954ee390b8e800e2fd57b5fed07d17328d34",
-      "bytes": 435,
-      "zkp": {
-        "commitment": "6c69b58c51af8c44b640e2350eba9a8ce191cd90710a0843ba9217224be35814",
-        "nonce": "ddf1274e751cd6ea2dc7c421cf0377daf29953df952600275ab4f470dd0af989"
+      "sha256": "e451713e746b3904459fc578babc25111479e639e293d235e5d674702e107f82",
+      "bytes": 503,
+      "commitment": {
+        "commitment": "1533efad7a4c548563bd3cc413df366ced7241c1a550aa28345ae75c40fb986d",
+        "nonce": "d3b9a7b9443391b6946e8e61442fc2584658a7956738894f582ba0c9427a4990"
       }
     },
     {
       "path": "arkhe_orquestador.py",
-      "sha256": "3b3be62a5d268e7c10d05bee02778cc60225ae63659a8bd303ea74fddfb5d9a1",
-      "bytes": 3360,
-      "zkp": {
-        "commitment": "33f14865cb6a46aa88a40da1d989edb2e1042f5d54aec30922a4ba304067c505",
-        "nonce": "ad49904caa47f0052fae27030f3a1f42011011defdfa4f6f98d41ce695238ba8"
+      "sha256": "88e1589f1e869668bb29048fe5ee193ccf6af248b9fdcfa076202c3ce773f901",
+      "bytes": 3844,
+      "commitment": {
+        "commitment": "233aaa5252119de79b0e1940576c9e872facb91da37fca6c120ccc2d23884dd9",
+        "nonce": "f7fd1c28475bf8fd9d07352b743e360f8f8cc24343cbc68687ea422ea1b28324"
       }
     },
     {
       "path": "arkhe_vault/verificador.py",
       "sha256": "3f863e042d54b727abd92f5e8a05b37322cddc2149e1ddc7c50c73aa0289f680",
       "bytes": 710,
-      "zkp": {
-        "commitment": "09bb3759ed69adf379a08167f49f7af872f7088872bf6d69b51471cf3078f9f5",
-        "nonce": "8ccfa704632ee37a85854f0e6263aefee019f2c310441b74a6aa4f1f4b0f8d25"
+      "commitment": {
+        "commitment": "113fe53da29af1da1493cd2ca3c184586831f62529cfb963d069ed6175efbab4",
+        "nonce": "9a35548c7d5e4154a95674955f712906349f184b3019c082bbefadddb0334aae"
+      }
+    },
+    {
+      "path": "docs/AUDIT-CONTRATOS.md",
+      "sha256": "018d7caf6ae7cd2fd9805674e03685d5f0470ec90cb0979b82821db3953a3992",
+      "bytes": 1621,
+      "commitment": {
+        "commitment": "bc87bcf516c69ca11ea81d42d347b7c74bfdb5c1b1d619d2c80c4740a5b30e30",
+        "nonce": "86ee47ca563b5afcf5dfe8700318ce59fb32addd7bde95eabe00889100c9ec50"
+      }
+    },
+    {
+      "path": "docs/AUDIT-FORENSE-ZIPS.md",
+      "sha256": "5980d7b5a3aa55493cb51d0f8e60cea51a59d5ffa7dcb6b926f1f5d1e35c06f7",
+      "bytes": 1154,
+      "commitment": {
+        "commitment": "3b8be17904fdb28e522fbabdeb962cc010d2939b723f06d709e68d5fde0203dc",
+        "nonce": "7fabb576bfcc12cd889931959559e4ebf3e4fc0666a8037f74809e268b358894"
+      }
+    },
+    {
+      "path": "docs/AUDIT-ORQUESTADOR.md",
+      "sha256": "2940bfa8b18c10a873949a42af2d6580026d04cb619be0359af325aad14eb9d2",
+      "bytes": 985,
+      "commitment": {
+        "commitment": "581e913dad2b00d4ae8643e74cb5556076f85e88f4f09ef7f4d5975b2f5a7494",
+        "nonce": "46b607420f6d524280ceb9abbc2b581b1cc315f51774ab32c87c191c90dfd95c"
       }
     },
     {
       "path": "docs/CNAME",
       "sha256": "cf58187f942c8a55fd1fe0db2c71072a7b53574fb009e9410fda85772a48ab51",
       "bytes": 19,
-      "zkp": {
-        "commitment": "d4ec6bde6a2781cd4945e9e119b75ff6d14502e0aeb7ef81aee2fe98174944aa",
-        "nonce": "b0968eb7eb8089ebc6cda52c41c5e5e251170857c5671cf840b233911c05e694"
+      "commitment": {
+        "commitment": "8a63e812d7e2ca69caa2189dab24369073ed0651efb9d784645575c344d927a3",
+        "nonce": "6703dee45bcc5ee5e082a827e1c6d7c86f587db6b7edf58bc09cef539482452c"
       }
     },
     {
       "path": "docs/LEGAL-BERNA.md",
-      "sha256": "3ea0f07d543621c24a2764cf8ad166fbe514ef1822288809c7be38061f37d6ba",
-      "bytes": 1143,
-      "zkp": {
-        "commitment": "fc61309cd230cbf2bdda14cb700735ebd10c2e50f43602568640b7d0a2c918e5",
-        "nonce": "5b8455efb758da699cbb5675bf2f56fd82b48db84027b9595120a4e563259633"
+      "sha256": "3af11df3acc20ccb5cac3d4a93d5708dd80baec228cb54ce3b8c8a79c2fbf274",
+      "bytes": 1202,
+      "commitment": {
+        "commitment": "ee9918afc12be9f818f121762b19427d0841b467b91280f44db9a4e73e6b0b80",
+        "nonce": "55929eba2710b1a0cf4d912ed629c92093a1ffbf32c70ca45202d320ff4a6737"
       }
     },
     {
       "path": "docs/README.md",
-      "sha256": "4bd6e87bfff82b283db71a57b5aa6928c5e11a6172f8bf84bf8f1f87ce240ba0",
-      "bytes": 71,
-      "zkp": {
-        "commitment": "ab57118daa676e1455808e5a39e7b5de0e8046fbaf17601025961e35a8943cde",
-        "nonce": "b8cb6da634b729c0c12705a47587f57088bae7c75f8fa0f86382f060d6da27f1"
+      "sha256": "1bd71916e18e899c8f1a08d5dbb254584da64e57c26e857e9513d2d26f359723",
+      "bytes": 139,
+      "commitment": {
+        "commitment": "aac9585227b43c76108510304345f57ff1b0d0c64f2bc39bef1f1b7726226a37",
+        "nonce": "26163ee7328909e6b05440792c9c6ff0f5ec44d9a489fa3d0ef6c579a6fea74a"
+      }
+    },
+    {
+      "path": "docs/VERIFICAR-FIRMAS.md",
+      "sha256": "01fd9baaee8fec99e79755831961af4ee20420da1e56eb6b08b9ab15b3a80b93",
+      "bytes": 599,
+      "commitment": {
+        "commitment": "87cea2e97c939006f347a0173863c101cc20119dd70780a9765453d6c0e8a1e6",
+        "nonce": "51b690556acd6044f4958cdc1edc4dccba69df36e14c028c626fa87f42684c37"
+      }
+    },
+    {
+      "path": "docs/VERIFICAR-OTS.md",
+      "sha256": "956478e59420cbb779871056a31838b6886fd62a0f980cdbf07d5bc6d53d9289",
+      "bytes": 796,
+      "commitment": {
+        "commitment": "2766393eeb22b4d93b652b7e4c13c687a8db842f26824a79fb3beed90d405ad5",
+        "nonce": "a87c5a16b3cd91cbffbd97c5b2483df74a25e42ec29ad7b34650af19f973e031"
       }
     },
     {
       "path": "docs/VERIFICAR.md",
-      "sha256": "f1b2ddea53b8ab76e76a224da7284a51ea7abede7eabaa00069a0609fab6b901",
-      "bytes": 728,
-      "zkp": {
-        "commitment": "d8410ea592671109d64368c0fe2f84b3fbfeaaeff16c8d639559d565ae700ced",
-        "nonce": "cbd0fff14517cb6b04a86104b3bdd239da1f5c48f7432c2e46a0c8ebc133bfac"
+      "sha256": "20a94c08e702ef300d327d3f058c54896eebbb2a04f37e2f33574145b3a8fd06",
+      "bytes": 824,
+      "commitment": {
+        "commitment": "3ac8dfb418cf3e69984c35ce104637ef85733b2a4006302719b53f4487b573fa",
+        "nonce": "40bd7a4200171e89a00f9baa96ae8b3ccb3ed306c0bf66e67141532afcec66ea"
       }
     },
     {
-      "path": "docs/index.md",
-      "sha256": "cd380401a14b49671c5a062eb284b1bd02fa5e63091753337c81a2b5e36fde42",
-      "bytes": 3183,
-      "zkp": {
-        "commitment": "3fa8d6c34e6b4bd8bb3d8de45d2f967ba2184edeea07725eb0de67ffe0c58af1",
-        "nonce": "bca8e6bac63f51ec7791dac9115f9213b12baecb89bb6bade7628e05cbebcbf1"
+      "path": "docs/feed.xml",
+      "sha256": "25b46785dea9259f6a850a6b6eb8c8af0917000fb9c129caf928c76e1b09e08f",
+      "bytes": 476,
+      "commitment": {
+        "commitment": "7189065eb78313f4121f8fb7e5abe7ab198b7ff674029dc40dbcd3954010120b",
+        "nonce": "5c4f1425596474f4bd135fd794a0d8496c846c55abcd6553fa5a70d059b9a496"
+      }
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "ff53c4c583786b027a20e5a192c0cb95b5b5d1cdfa99b6f5286f1bc39eb270d1",
+      "bytes": 1554,
+      "commitment": {
+        "commitment": "1ccb98abc1cde2c7f6a61294e9dcbe99f2c6ec5ca5348416991c2e57c5241477",
+        "nonce": "48795162f9ad68c29ee632e2760f892a477fbe67fa2075175c588f2017c1c0a6"
+      }
+    },
+    {
+      "path": "docs/reporte-forense-2026-12-01.md",
+      "sha256": "2ef96751997765960be534eda17ad254f8f8be2b57fdda4ff98df979bf3fcb76",
+      "bytes": 3171,
+      "commitment": {
+        "commitment": "1466c6a4a0858f27ea787fe299344fe81f17bd69beffa19acc5971dec6840cbe",
+        "nonce": "0973402ecaa010c152ac25f80d21596ce8df0773eb99f95f4e25773bf0227ca4"
+      }
+    },
+    {
+      "path": "forense/traceability.json.ots",
+      "sha256": "4f2abb91d7fab2b963e56a7f2fcb9e4780ddef1d6098787a1939196e4dda01d0",
+      "bytes": 875,
+      "commitment": {
+        "commitment": "9d32411cf4ba61096f4ec9b4b64dcf32ffe508adac9f57d79910aa66017858d1",
+        "nonce": "829fbcec49eaeb019535cc84d32601e1c5020d0c7fd06db60baedca6bbbc3854"
+      }
+    },
+    {
+      "path": "forense/traceability.json.sha256",
+      "sha256": "d3c3c984865a03a75e224a2d2f8acc50c4ca039ecf2ed3dc5d8c0a0a641334e9",
+      "bytes": 92,
+      "commitment": {
+        "commitment": "1884bf97ff60b674358da70a89f8a92122aa52c5cb3d93d6d29a6b6ed1adb097",
+        "nonce": "adc3537b18b371b024bd32034cd8f8446c93177d9f489cef598963b0b8e3935d"
+      }
+    },
+    {
+      "path": "forense/traceability.json.sig",
+      "sha256": "fc90a4060865bd39e4e4f1ed8e78fb3c9ca59d66a608b7d5c7f57a04ed22b6e3",
+      "bytes": 167,
+      "commitment": {
+        "commitment": "b544c360fd8b736db8dd6ed68965904b6919eaeff9be0c96e160bb69a7ac5d45",
+        "nonce": "71577208f0057bae05688b1a6463ed8834f3042d0de226191bf22d6637162967"
+      }
+    },
+    {
+      "path": "funding/ARKHE-FUNDING-v9.zip",
+      "sha256": "888e26054eb6eb2998dea8937eeea1aed8e0a5744c9539dbfb4f76a09d2b963e",
+      "bytes": 8521,
+      "commitment": {
+        "commitment": "fe47b20e3b7f2f552734a4525ce6549d3fd6fcd0cebdb0a4892c43ffc8efa1e2",
+        "nonce": "9ec1c36abff807c775df6b14c6c174767391f265fcc50b6e47569c7d0a44e185"
+      }
+    },
+    {
+      "path": "funding/v9/00-OVERVIEW.md",
+      "sha256": "2f9afa32755b3c2bb5e3eb0d946a3bcd1f6e9edfece0f2bce26ddc210e5b9895",
+      "bytes": 2903,
+      "commitment": {
+        "commitment": "cc33bbf923e88400e95139bc14e8b9f578cd367c02118679ef9c096ff068e380",
+        "nonce": "427e794cbd958871c15e4e7a5594bf9dbde38066d8f63311752d560ef35b3e3b"
+      }
+    },
+    {
+      "path": "funding/v9/01-LEGAL.md",
+      "sha256": "457134f74de853d50c9b96c82ead1a98c9b906dd05a855ba6c5f58a17d1badde",
+      "bytes": 1181,
+      "commitment": {
+        "commitment": "45eab028fd0603e5813eb62b83b6f79f855836539da00b038df49282fd3bfc5a",
+        "nonce": "2d40a92e8fefbd41fb666eb978dcbef4d136b94fc0d0db9d96be245332154a83"
+      }
+    },
+    {
+      "path": "funding/v9/02-FORENSE.md",
+      "sha256": "30c84ff04cd0a74c6d55fc9925393fd758eb7ee0f2ba58d43af8771f6a9da9a2",
+      "bytes": 3970,
+      "commitment": {
+        "commitment": "70c9517e0b22dcd041f1b896ab0fd32fa217e39293463b0ad3924c41d3ca3906",
+        "nonce": "2816c965ddeb49e9feb37aefd5316d5867043f6b510bb2bd3b2a8bae096c682e"
+      }
+    },
+    {
+      "path": "funding/v9/03-WEB.html",
+      "sha256": "ff53c4c583786b027a20e5a192c0cb95b5b5d1cdfa99b6f5286f1bc39eb270d1",
+      "bytes": 1554,
+      "commitment": {
+        "commitment": "ca7c5d8c59f9283abe1c3e227ea7d825f92955f2fe7133e085795f140d827830",
+        "nonce": "744d62a709eb25f5fadf3198ce59b75449358fd55f069eec15663d5f5f117a96"
+      }
+    },
+    {
+      "path": "funding/v9/04-CITATION.cff",
+      "sha256": "71ca7c3c4bdb2439914248653b943ac6a532bceb02063fc8dc7797076827bc0b",
+      "bytes": 542,
+      "commitment": {
+        "commitment": "2fae77c964599cbe9cabe12da7ca6ea542bc63dcde8edb3cb3e179c74b6d2116",
+        "nonce": "2cfee404d609e9ba23986de332fd0a9e4423065b5e3e74385e65552df9d04eb7"
+      }
+    },
+    {
+      "path": "funding/v9/05-PITCH.md",
+      "sha256": "e19c4af4e1e3d46d8d18c78eae8a5f0145fc9240bd035c7d8ea04b32515e80c7",
+      "bytes": 1059,
+      "commitment": {
+        "commitment": "9d6bfdd3256c20014343087f7518ec5c4cb219a9a347b08cbb44463b30a42658",
+        "nonce": "047191a8af50098ab43a08376c98eac05d88fcbf12b366a5cf12aa931f18065b"
+      }
+    },
+    {
+      "path": "funding/v9/MANIFEST.txt",
+      "sha256": "ac55f5f21113bf5dbf0af7ad02a81411b73a8c75c474bea51fea7c9d9d21d638",
+      "bytes": 543,
+      "commitment": {
+        "commitment": "7498afefdd4cbf2a9664c52ac4f502f6e28d5d2bcb685e5271719f49c7e1ab4f",
+        "nonce": "4d4cd6611b6714ba429d85d82c465008440e3b4f78151b0e255d5ecc4442b0f5"
+      }
+    },
+    {
+      "path": "funding/v9/MANIFEST.txt.sig",
+      "sha256": "a5464ed90b0ceade014397017f469ea7e927400032014ad42540da39b3071e87",
+      "bytes": 265,
+      "commitment": {
+        "commitment": "adf2a7bfdc69ae19ca40eabfe704c5ee0acb2b7f1cdb016cc9cd189cce57cdb8",
+        "nonce": "ca12f45232b4a1a65b079688ad799e2db50368bb8eea4790c13e8fe415421083"
+      }
+    },
+    {
+      "path": "legal/ACTA_CONSTITUTIVA.md",
+      "sha256": "457134f74de853d50c9b96c82ead1a98c9b906dd05a855ba6c5f58a17d1badde",
+      "bytes": 1181,
+      "commitment": {
+        "commitment": "e8e06e83748b5fbc5fc551b131e299833cf670c5a43f7f3cffaf939c6954e019",
+        "nonce": "fb07e79d738156c40749ef233ba82af844515bf4b0c93ff534c0771424f868e7"
+      }
+    },
+    {
+      "path": "legal/ARKHE-IMPI.zip",
+      "sha256": "44251d3056eb50bbafa32b7930ad8862c00e2441200771c097cc5814a02d9954",
+      "bytes": 685,
+      "commitment": {
+        "commitment": "dec170cd4659567381d74aa8eecead511a18a23bd9630aa6819fbec63c64af0b",
+        "nonce": "3c484f55381aafc61600e92b1b89d4eb7ab4c354a2c5c049c65120a617c6adfe"
+      }
+    },
+    {
+      "path": "legal/ARKHE-INDAUTOR.zip",
+      "sha256": "336798cb2174971fe4b3c525c9b5c0023e54585647e2cb7009b7c4da70a55739",
+      "bytes": 4333,
+      "commitment": {
+        "commitment": "7f7b28b568eda5340bd1a0271568e730d73a7fb79033ab3c43fbeb3d43dddde3",
+        "nonce": "a60f141e1f664d0c61f0feebd67dc09ac4050b4b22b5f6ae95e61ccc374632e5"
+      }
+    },
+    {
+      "path": "legal/NDA_Template.md",
+      "sha256": "5dd30bf12f04b1543d946a4c8e696837f03a18b5b5481e36c344bbca15c379ff",
+      "bytes": 990,
+      "commitment": {
+        "commitment": "d0bd0cc26117b3b94138e8251349ee80d1f88741985374e6ae67f82aa78cff27",
+        "nonce": "ad346a1afb79355488951b36b8b82d9d6024353d7af1f899125c0246279089ef"
+      }
+    },
+    {
+      "path": "legal/impi/SOLICITUD_MARCA.md",
+      "sha256": "ffe8174bd27ac7d93d03fad73d8707ac648826d957b2837c09dccb01e73dd850",
+      "bytes": 496,
+      "commitment": {
+        "commitment": "c4e087a7cf617d8ec90941e95f1bcae3a30be31352a3c3e97f3820fc674dd115",
+        "nonce": "42e29f3b23c4452374c1ba3bf334eeb42be34edf01ca44da10a7f00801c1e167"
+      }
+    },
+    {
+      "path": "legal/indautor/MANIFEST.txt",
+      "sha256": "10407bfdf8bb43bd7c71046ac978f666bd05218fc8782195555e141b4a4e95cc",
+      "bytes": 377,
+      "commitment": {
+        "commitment": "7ed39821ce83528ff937e1b4c3ae9da425ecbc792433fc1884d68d80c9c19696",
+        "nonce": "3db9cdf87436c6dd3396b916adcbad465ffe78547344dfef4f8e9a3b7fca79e7"
+      }
+    },
+    {
+      "path": "legal/indautor/MANIFEST.txt.sig",
+      "sha256": "0f87d01e2c4330b29d6c837dfa3cf399f570fb5efff3c012755c9f14c40cb1a9",
+      "bytes": 265,
+      "commitment": {
+        "commitment": "50432b6a743e7d33b02190a7fa4b7f4be3b346aea5c2e282efb1b6cf7aac7397",
+        "nonce": "390be61c3d54534bd62f1fde970c7b795c6f237b2cd6dab4f71a6a99e79ef8ad"
+      }
+    },
+    {
+      "path": "legal/indautor/README.md",
+      "sha256": "2f9afa32755b3c2bb5e3eb0d946a3bcd1f6e9edfece0f2bce26ddc210e5b9895",
+      "bytes": 2903,
+      "commitment": {
+        "commitment": "2dd4a320ca6be75413ce7acbf1ef7f1c88020fee29ea90510dbd5f2d8e542476",
+        "nonce": "db7919cd3a71d669918370911c34cf3b9385cded1209e568c1fc88a9c3de363f"
       }
     },
     {
       "path": "ml-dsa.py",
       "sha256": "96cad28961ff652676ffd5462e8f40885f9d4685ee6ba2c90a2c985adf3464fe",
       "bytes": 841,
-      "zkp": {
-        "commitment": "b8513430855615f167bfaa7c2b41ffb273a1318b1d439dbedcebfedb7de66bc9",
-        "nonce": "39e50667984ad70c526c1a6c11a1635bc4615f288ffe601ff59e946f5a76c969"
+      "commitment": {
+        "commitment": "9d93fc43b1d7d7494ce3f02ff292768b342aa8b8af6d247fb9b1254eeb95a693",
+        "nonce": "14b7583d8473fa2ebaa172ebb2d78b3de2b69fe8a2892a3d151207ee978a146b"
       }
     },
     {
       "path": "ml-kem.py",
       "sha256": "8dee796cb829c282b2fc991cdb5dc9426af5cbb19adb3580bc8200cc3f04b27f",
       "bytes": 931,
-      "zkp": {
-        "commitment": "c38defbe51354e9d1dd88adfdd89f3b5c877ced07f58da69a34ce96b57ff1d30",
-        "nonce": "78482b16f4bf8b10cd5a2c925377c08fced6bc0ae6af2250a861760691507652"
+      "commitment": {
+        "commitment": "9b2c50a973ead64bc4fb16c1e2a450d2d2dea5b7be1d724d98f15c7bb75b896e",
+        "nonce": "cef825d7ad3bf258ca1e71cb429f60b78e819714dc29a0198c0fab7fb0e8747d"
+      }
+    },
+    {
+      "path": "paper/00-README.md",
+      "sha256": "2f9afa32755b3c2bb5e3eb0d946a3bcd1f6e9edfece0f2bce26ddc210e5b9895",
+      "bytes": 2903,
+      "commitment": {
+        "commitment": "288a231bc896f65d938d1e4d323091c83a9a345e0eec24ef12a328502598cfdd",
+        "nonce": "c5a05b2547550b206341a1d03d97ba9dc481bbb9a68cb025d886f8c21acc21e2"
+      }
+    },
+    {
+      "path": "paper/01-ACTA.md",
+      "sha256": "457134f74de853d50c9b96c82ead1a98c9b906dd05a855ba6c5f58a17d1badde",
+      "bytes": 1181,
+      "commitment": {
+        "commitment": "c742f42f859dcc05f95835edeb1ecc0b3e13fd890a42fb33c45d695b4f324b09",
+        "nonce": "10cc36eca8fe46664272486ab561a9f534244aba6b7cfaae90be749cc283c92a"
+      }
+    },
+    {
+      "path": "paper/02-REPORTE_FORENSE.md",
+      "sha256": "30c84ff04cd0a74c6d55fc9925393fd758eb7ee0f2ba58d43af8771f6a9da9a2",
+      "bytes": 3970,
+      "commitment": {
+        "commitment": "507311aecbaa43879a7530c0f6b943a2e2a2c8622c42a53a9a7869cc497bdb7b",
+        "nonce": "f8d2203b97fb411c5ad2bb604964fe39c375b0d2c3597ef011dc6739229e87db"
+      }
+    },
+    {
+      "path": "paper/arkhe-v9.tar.gz",
+      "sha256": "7c536bf4b0f1913bb3370a4e9325087cd34de6e70d68f147c3a7d7a3ab3a008b",
+      "bytes": 9055,
+      "commitment": {
+        "commitment": "42f4d6ef0895a454afafde991508cfd0985b3f6f0e852bff33e95afd8e2e070f",
+        "nonce": "8f1137bca990dfed299bf44880df2616ed9bbf50966eb1276885e1205bdea62d"
+      }
+    },
+    {
+      "path": "paper/arkhe-v9.tar.gz.ots",
+      "sha256": "4e627878859732cdf2346b80fd86256a83c4520ab82f4b95baa79c5af392e8e1",
+      "bytes": 1015,
+      "commitment": {
+        "commitment": "9d8c40cc75be808376285895a6a4846d4075f7593371c126a310e54f898a5d6c",
+        "nonce": "6c5a4c49d79efced2524c0abc5c5c642d8a0ba06fe5ba21c33767deb9db1b177"
+      }
+    },
+    {
+      "path": "paper/arkhe-v9.tar.gz.sha256",
+      "sha256": "42d33897304465cf263d2963d31c7939fdbf2e6f22b70af269b56d2f6a26c734",
+      "bytes": 88,
+      "commitment": {
+        "commitment": "e32c1d936a58a4c45217f54c1fb0bc50779b412e24e7adcbcced618e8a66230d",
+        "nonce": "ccefcb6691f0477a815886a08368519ff2d481a16eec7022df1556dfbd4f9a2d"
+      }
+    },
+    {
+      "path": "paper/arkhe-v9.tar.gz.sig",
+      "sha256": "9a3e3b2f2eadfff0441fedb34383f37ae8893c5b48fff04b2f9d59a7c45029ad",
+      "bytes": 265,
+      "commitment": {
+        "commitment": "981d60d639614b5c47bce3a8bf265eaf24af164199f25a25f1ef8650c7e4cc03",
+        "nonce": "a3c118d5ca0577b3ae4f558e9a712780c637fa3f9b1e105a4a85c87b0b041d44"
       }
     },
     {
       "path": "requirements.txt",
       "sha256": "b2f9210dbc7f977840d92fa20b72dd529eb136ab720da0896aa32457bd1204ba",
       "bytes": 64,
-      "zkp": {
-        "commitment": "b59e62d07d55336040b7e356c001e5a026d3175d2b3c43c5b8f90cfd31361abd",
-        "nonce": "cee535bc178d59b73024df8d51962dad12d923c8e2745980ba2a0e16309e27eb"
+      "commitment": {
+        "commitment": "9aa9d9c15a8e4a91f7863fc94640ae71bbbbee4927c5123a3694c8f619be395d",
+        "nonce": "7e9fed793c1fcd882223a892a144d20b557b9756963404f15c079c70e813b5b0"
       }
     },
     {
       "path": "setup.sh",
       "sha256": "f3926dbff139021f4d02006864189598b956993067dc7ffe085b5dd7c292ebcc",
       "bytes": 388,
-      "zkp": {
-        "commitment": "fcf0a1fb9cbb80a8ef07e88108b6dcd1e177bf27ef26a337aa816113475127e2",
-        "nonce": "a539df9af54504942a54a1ef6e2dc8488aebeac93b9df71db3c6686de47fbc15"
+      "commitment": {
+        "commitment": "4c65a463571c85e1f71f5ef4a2a170d6f59d21db62d5f1108340f1e615aff7d4",
+        "nonce": "a58371e67b066c5a4721d101f49486c5202a99aeccef29472bb27379e3faef43"
       }
     },
     {
       "path": "src/core/ArkheDAO.sol",
-      "sha256": "485ebf009e7c8ad1f583124bf21bdde8612b9d44b903e3073f0dc41d1014590e",
-      "bytes": 1116,
-      "zkp": {
-        "commitment": "b35bb294ec231918c827ab64a9846bf150a1e51d83747ff51f2c9aec2d855cdf",
-        "nonce": "bde5901c89cd539ad423e6e5007165e88c4e5c483d0433480c10ec74894f06c2"
+      "sha256": "86106355cfc4fe6ef0e166fb7b750f472e9dcccb0320c90dcfc090143a4bc152",
+      "bytes": 1217,
+      "commitment": {
+        "commitment": "5107a91024841b86956113842aa0030391b072f8175fdf6e29929bd5f9355bef",
+        "nonce": "faeb125e4cd24ce4d6d6ebb4a9ac65a8f1dfaced6803d1032704bd554fefdb5f"
       }
     },
     {
       "path": "src/core/ArkheLicense.sol",
-      "sha256": "ed760297145b0541563623e8ea7488bf1a73c258510aef4b9cfa1dcf7d4a223d",
-      "bytes": 637,
-      "zkp": {
-        "commitment": "506ba54a1df6d492fdda011555097f2c767544f88635e93dfbd42e95184bb446",
-        "nonce": "c613d7ae7d1259fe7fda66dbbc894d55871e6302f58241ef5dbfc6c4a20f01fc"
+      "sha256": "cc48e7490def4fc7b966f5b5b61bb34530346282bee604b60cd6c166b53c2b01",
+      "bytes": 738,
+      "commitment": {
+        "commitment": "3e961817e2ed2a2e04c46e0efbee5379b67791fb8eaf1f528e2904c406571a2e",
+        "nonce": "20d28aaf360ade92f12b2a4721843f059ca5a88ddfc81854c27733481908fe4b"
       }
     },
     {
       "path": "src/crypto/pqc_vault.py",
       "sha256": "550922e86105009277fff0ec22ca5acd8c74d7c2163a392f4d672f66825a1b10",
       "bytes": 408,
-      "zkp": {
-        "commitment": "265210cd74c6bb6690c1dcad0df73d65fcb407c7c1b7023f862e1c8e781f4191",
-        "nonce": "7cbaf42e6b3626622aa15a2ddff32e970f9cdad013adced0a061199d8bfedf4c"
+      "commitment": {
+        "commitment": "68c819a28ecc0eedc219f8bd5b8ca5683dde994b0f6edfce883a1fda4969554a",
+        "nonce": "f5d18db97923dd56caae135ed4c839b04774b944432ae7e5d4a6003a7c8d894f"
       }
     },
     {
       "path": "tests/test_dao.py",
       "sha256": "e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900",
       "bytes": 502,
-      "zkp": {
-        "commitment": "72267ad1b7dca593b744b7e0c1b4b7e8546be7b629f0407962955aa363e29c36",
-        "nonce": "e54fa3c214b9f4d75e8ffa36246a62bb560688d55d3ce037026d5862628a41c8"
+      "commitment": {
+        "commitment": "3c4d7af0b473aaf0d15715a0d2c3b5d0d334058a3983df4dfe9af5d7afa10df9",
+        "nonce": "6b324fc4423e45b398eda3df13143ce07ac28c4dcea5dd8288129820af8b2a29"
       }
     },
     {
       "path": "tests/test_license.py",
       "sha256": "e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900",
       "bytes": 502,
-      "zkp": {
-        "commitment": "8488281a651a6b951e347f7623a7c5f34604d79c320a878975fe242034ac257a",
-        "nonce": "e74c9b5ba226d718a18626de3257f32820801cfb304ec54a62acbd29b178b51c"
+      "commitment": {
+        "commitment": "4bb02b709c8c2d929debdeb5f82c6a4d3aaef52cb803b637bed742fe3249edb7",
+        "nonce": "9d56e96b95bfa4f0104b1a45d9669c7c90b32198bb5f12d4d785a20a6bad0fab"
       }
     },
     {
       "path": "tests/test_pqc.py",
       "sha256": "a344e9058fb74d30236821366b5bbdb2e8d0bd0902c03f4de19d50e1d59af466",
       "bytes": 548,
-      "zkp": {
-        "commitment": "cde33aef98b8605c072eed7cf49a55252949c3e5fcd5c71bdf20521147b34e55",
-        "nonce": "65048e4d62e3d298ed7d5c97db19e442c7af2c4d11ef17302caf45c043b0c87a"
+      "commitment": {
+        "commitment": "9e5793951e54eb7a33c0fbe5d8f0246d757faf1ececdac0ac645b681734b8d4a",
+        "nonce": "af9ac6091ce02b1d9e21f89b32bc774a05b2cb82fdad437162dba175107c552f"
       }
     },
     {
       "path": "tests/test_solidity.py",
       "sha256": "e2cb83d94992abc869fa355fe2fea2a8c803a2d100a3912479c017ec0e44d900",
       "bytes": 502,
-      "zkp": {
-        "commitment": "40fc5f944a6769ee640f0dfe76e839a387299ad06adc592bb2d47f6855abd0fb",
-        "nonce": "2a16efae8784f1858a35a0e2bafe7f0e9b3155f5162e7614968ccdc0915758e5"
+      "commitment": {
+        "commitment": "7fa8bb6827abdc2af853d3edb6de7173e3d44619bb34432e19c5747a94bbd434",
+        "nonce": "7de9d8b16c8650fdabd9923fff81f5f6637136ca9ff8c1be5ed5b472fa3e9496"
       }
     },
     {
       "path": "tests/test_verificador.py",
       "sha256": "7eedf1da2b45bca7b28bf75bcc30121b375cbf01565a1b3206c127e105b86ba1",
       "bytes": 540,
-      "zkp": {
-        "commitment": "1c3dddb82c9e472f514eaa563829b372675f5fd41a0cb1839a84e7829320bed3",
-        "nonce": "6d97ef502870b52f42b73918b7c7e7e6a39d888b7062c2f68137d992e5776a3c"
+      "commitment": {
+        "commitment": "7f35d3a45cdba1f9a4be8a7beea8c62a5e3d5c888955072730d696d4c1470c64",
+        "nonce": "793571670e89a48b2f95bbb15ba542d9d7aee604189b6fe8855f2cf75b2708a2"
       }
     },
     {
       "path": "web/index.html",
       "sha256": "e39a6f822b0a685095d12b8abc2be9604e8b0debbf4ab3fcc53115780fbb7eaf",
       "bytes": 219,
-      "zkp": {
-        "commitment": "3eb84e47e4a966311f8dbeebdf2fda430142752b63653a41acb8210ca18a0e80",
-        "nonce": "66e4d02af137886037391c2825f9ebe29261c43b55c123acc08d751e3fd34a94"
+      "commitment": {
+        "commitment": "32c602f44581ac00e827061c8584e525f9ceeaededc05c08215191c1b0c7d47c",
+        "nonce": "2f6b87192e55f215671714e3fa8989aae53b094cd94ab004368dbc92f7608f94"
       }
     },
     {
       "path": "zkp_commitment.py",
       "sha256": "339504c40fd9f3b8fe2b200c63e748c6bc2a601662712db110bda26b7d273013",
       "bytes": 713,
-      "zkp": {
-        "commitment": "d6838cb9925fe39d66824107c1e4e11bdab66d446d8478efa5a06dd0f5d444cf",
-        "nonce": "55885574cff6ae78d35e04764fb65cb5d3cfd47921f8ccd6afb572003e90ca36"
+      "commitment": {
+        "commitment": "b05088128ca31b4a68797d5f9ec09b1380f9f028d0fec9661f8b5dee0f783ada",
+        "nonce": "9716aa33b4cb9d7bc2eef4c6c76e3a62e4da80215af547aa0f3b72723e2837c9"
       }
     }
   ]

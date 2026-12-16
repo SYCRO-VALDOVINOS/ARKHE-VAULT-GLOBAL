@@ -11,7 +11,7 @@ La ley internacional (CNUDMI) reconoce equivalencia funcional, pero no la nombra
 ### 2. Por eso creamos la categoría
 ARKHE-VAULT no es software. No es un paper. No es una DAO.
 Es una **infraestructura de atribución verificable** que combina:
-- Criptografía post-cuántica (ML-KEM-768).
+- Criptografía post-cuántica: ML-KEM-768 real solo en pqc_vault.py con oqs, ml-kem.py/ml-dsa.py son demo.
 - Gobernanza 51/49 on-chain (ArkheDAO.sol).
 - Licenciamiento automático (ArkheLicense.sol).
 - Trazabilidad forense (SHA-256 + GPG + OTS).

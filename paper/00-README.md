@@ -40,7 +40,7 @@ Detalle completo en docs/VERIFICAR.md
 | Módulo | Archivo | Estado |
 | --- | --- | --- |
 | Forense | forense/traceability.json + .sig + .sha256 + .ots | Sellado |
-| Cripto PQC | ml-kem.py ML-KEM FIPS 203 + ml-dsa.py ML-DSA FIPS 204 | Demo + interfaz real |
+| Cripto PQC | ml-kem.py/ml-dsa.py Demo hashlib/HMAC, pqc_vault.py Real ML-KEM-768 con oqs, V24 abierto | Demo + Real KEM, sin ML-DSA produccion |
 | ZKP | zkp_commitment.py | Commitment sin revelar secreto |
 | Orquestador | arkhe_orquestador.py | Genera traceability |
 | Verificador | arkhe_vault/verificador.py | Verifica sin llave privada |

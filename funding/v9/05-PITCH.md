@@ -8,7 +8,7 @@ DAO LLC en Marshall Islands, licenciamiento on-chain y 4 Guardianes IA.
 ## Por qué es único
 - No depende de PSC (NOM-151) ni QTSP (eIDAS): usa equivalencia funcional CNUDMI.
 - 51/49 no es coautoría legal: es gobernanza algorítmica verificable on-chain.
-- Protección post-cuántica real (ML-KEM-768) desde el día 1.
+- Protección post-cuántica: pqc_vault.py usa ML-KEM-768 real con oqs, ml-kem.py/ml-dsa.py son demo, V24 abierto, sin ML-DSA en producción.
 
 ## Tracción técnica
 - 9 niveles de blindaje completados.
