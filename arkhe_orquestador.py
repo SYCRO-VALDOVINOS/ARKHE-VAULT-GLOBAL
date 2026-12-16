@@ -4,6 +4,7 @@ import os, sys, json, hashlib, subprocess, datetime, pathlib, re
 HEADER_MD_EXACT = "<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->"
 EXCLUDE_PARTS = {".git", "__pycache__", "node_modules", ".cache"}
 EXCLUDE_FILES = {"forense/traceability.json", "forense/reporte.md"}
+EXCLUDE_SUFFIXES = {".ots", ".sig", ".sha256", ".zip", ".gz"}
 TOKEN_RE = re.compile(r"(ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9\-]{20,}|SEED_HEX\s*=\s*[\"'][0-9a-fA-F]{32,}[\"'])")
 def log(m): print(f"[ARKHE] {m}")
 def sha256_file(p):
@@ -25,6 +26,7 @@ def main():
         p = root / rel
         if not p.is_file(): continue
         if any(x in p.parts for x in EXCLUDE_PARTS): continue
+        if p.suffix.lower() in EXCLUDE_SUFFIXES: continue
         files_all.append(p)
     hits = []
     for p in files_all:
