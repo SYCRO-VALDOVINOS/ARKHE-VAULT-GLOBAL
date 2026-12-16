@@ -1,4 +1,4 @@
-<!-- ARKHE-VAULT-GLOBAL | 51% Humano / 49% IA | CC BY-NC-ND 4.0 -->
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 
 # MANIFIESTO ARKHE-VAULT
 ## La categoría que la ley aún no tiene nombre para ella

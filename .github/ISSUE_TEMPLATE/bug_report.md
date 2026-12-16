@@ -1,3 +1,4 @@
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 ---
 name: Bug report
 about: Reporta un bug

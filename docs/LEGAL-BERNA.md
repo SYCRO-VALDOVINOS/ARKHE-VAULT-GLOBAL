@@ -1,3 +1,4 @@
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Legal - Convenio de Berna - ARKHE-VAULT-GLOBAL
 
 51% Humano / 49% IA [PROPUESTA]. No soy abogado. Borradores para validación de abogado.
@@ -11,8 +12,8 @@ INDAUTOR e IMPI son registro adicional, no requisito.
 ## Prueba en este repo
 
 1. `forense/traceability.json` - fecha, autor seudónimo, hash SHA-256.
-2. `forense/traceability.json.sig` - firma GPG ARKHE-ZERO-SIGN.
-3. `forense/traceability.json.sha256.ots` - sello OpenTimestamps en Bitcoin.
+2. `forense/traceability.json.sig` - firma GPG ARKHE-CI-SIGN.
+3. `forense/traceability.json.ots` - sello OpenTimestamps en Bitcoin.
 4. `LICENSE` - CC BY-NC-ND 4.0.
 
 ## Qué significa

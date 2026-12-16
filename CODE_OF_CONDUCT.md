@@ -1,3 +1,4 @@
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Code of Conduct - ARKHE-VAULT-GLOBAL
 
 51% Humano / 49% IA [PROPUESTA]. No soy abogado. Borradores para validación de abogado.

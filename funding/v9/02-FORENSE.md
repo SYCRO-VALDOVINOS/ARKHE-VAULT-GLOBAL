@@ -1,4 +1,4 @@
-<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA [PROPUESTA] -->
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Reporte Forense
 
 - Fecha: 2026-12-01T19:37:33.084542+00:00
