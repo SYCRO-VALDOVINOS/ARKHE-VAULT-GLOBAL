@@ -1,3 +1,4 @@
+<!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Solicitud de Registro de Marca — ARKHE-VAULT
 
 **Denominación:** ARKHE-VAULT
