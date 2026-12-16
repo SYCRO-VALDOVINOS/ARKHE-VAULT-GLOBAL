@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>ARKHE-VAULT v9.0.0 — Protocolo de Atribución Humano-IA</title>
+<title>ARKHE-VAULT v9.0.1 — Protocolo de Atribución Humano-IA</title>
 <style>
 body{font-family:monospace;background:#0a0a0a;color:#e0e0e0;max-width:800px;margin:2em auto;padding:1em}
 h1{color:#f0c040}a{color:#60c0ff}code{background:#1a1a1a;padding:2px 6px}
@@ -10,22 +10,22 @@ h1{color:#f0c040}a{color:#60c0ff}code{background:#1a1a1a;padding:2px 6px}
 </style>
 </head>
 <body>
-<h1>ARKHE-VAULT v9.0.0</h1>
+<h1>ARKHE-VAULT v9.0.1</h1>
 <p><strong>Protocolo de atribución Humano-IA · Gobernanza 51% Humano / 49% IA</strong></p>
 
 <div class="box">
 <h2>🔐 Verificación independiente</h2>
 <p>Hash raíz: <code id="hash">cargando...</code></p>
-<p>Manifiesto: <a href="traceability.json">traceability.json</a></p>
-<p>Firma GPG: <a href="traceability.json.sig">traceability.json.sig</a></p>
-<p>Anclaje Bitcoin: <a href="traceability.json.ots">OpenTimestamps</a></p>
+<p>Manifiesto: <a href="../forense/traceability.json">traceability.json</a></p>
+<p>Firma GPG: <a href="../forense/traceability.json.sig">traceability.json.sig</a></p>
+<p>Anclaje Bitcoin: <a href="../forense/traceability.json.ots">OpenTimestamps</a></p>
 </div>
 
 <div class="box">
 <h2>📦 Componentes</h2>
 <ul>
-<li>Criptografía: SHA-256 + GPG EdDSA + ML-KEM-768</li>
-<li>Smart Contracts: ArkheDAO.sol + ArkheLicense.sol</li>
+<li>Criptografía: SHA-256 + GPG EdDSA + ML-KEM-768 real solo en pqc_vault.py con oqs, ml-kem.py/ml-dsa.py son demo</li>
+<li>Smart Contracts: ArkheDAO.sol + ArkheLicense.sol en src/core — NO desplegados, NO auditados externamente</li>
 <li>Legal: Acta Constitutiva DAO LLC + NDA anti-perfilado</li>
 <li>Guardianes IA: 4 workflows en GitHub Actions</li>
 <li>Licencia: CC BY-NC-ND 4.0</li>

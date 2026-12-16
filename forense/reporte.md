@@ -1,7 +1,7 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Reporte Forense
 
-- Fecha: 2026-12-16T18:30:05.045003+00:00
+- Fecha: 2026-12-16T18:33:37.116720+00:00
 - Seudonimo: ARKHE-VALDOVINOS
 - Archivos: 69
 
@@ -42,7 +42,7 @@
 - `956478e59420cbb779871056a31838b6886fd62a0f980cdbf07d5bc6d53d9289` docs/VERIFICAR-OTS.md
 - `20a94c08e702ef300d327d3f058c54896eebbb2a04f37e2f33574145b3a8fd06` docs/VERIFICAR.md
 - `25b46785dea9259f6a850a6b6eb8c8af0917000fb9c129caf928c76e1b09e08f` docs/feed.xml
-- `ff53c4c583786b027a20e5a192c0cb95b5b5d1cdfa99b6f5286f1bc39eb270d1` docs/index.html
+- `fa251bf49f0d9eecaf6460d202ff1487250d86ba2cda19de1af51e165bae6f76` docs/index.html
 - `438f48846341c39d128b192cbbd9d8923ae701a78fb0091d2def87f9809ea3ab` docs/index.md
 - `2ef96751997765960be534eda17ad254f8f8be2b57fdda4ff98df979bf3fcb76` docs/reporte-forense-2026-12-01.md
 - `2f9afa32755b3c2bb5e3eb0d946a3bcd1f6e9edfece0f2bce26ddc210e5b9895` funding/v9/00-OVERVIEW.md
