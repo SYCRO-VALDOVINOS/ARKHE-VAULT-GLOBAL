@@ -1,9 +1,9 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # AUDITORIA-VAULT-STATE.md
-HEAD 8abe872 Merge PR #5, arbol limpio salvo docs nuevos.
-Fase: 0 CERRADA, 1 BLOQUEADA V17, 2 EN CURSO, 3 ABIERTA con V22-V24.
-Semaforo: OTS ROJO | Legal ROJO | Contratos ROJO | Forense AMARILLO | PQC ROJO | Termux VERDE | CI VERDE | Produccion ROJO.
-Verificado: MANIFESTO SHA a233c675 OK, paper SHA 7c536bf4 OK, traceability SHA c80d0352 OK vs .sha256, traceability interno 43/43 OK BAD 0 MISSING 0, GPG Good ARKHE-CI-SIGN B4556FCE para 3 archivos, CI success incl Guardian-03-Legal tras fix b39c0a9.
-Hallazgos nuevos: V22 Alto License sin withdraw fondos bloqueados, V23 Alto DAO sin 51/49 sin anti-doble-voto sin check ID, V24 Alto pqc_vault no cifra mensaje retorna base64 claro descarta llave privada, V25 Medio duplicacion legal/indautor vs src/core y src/crypto.
-DID: truncado did:key:z6Mkjxj... es por regla VERIFICAR.md solo primeros 15 caracteres, no pedir DID completo. Traceability debe usar ese truncado no TU_DID_QUE_SACASTE.
-Gates APRUEBO: ots upgrade, ots stamp, deploy .sol, tag v9.0.0 + release, push --force, rm versioned.
+HEAD e11ce0f fix(legal) headers, llave CI, OTS, DID. Push pendiente en turno anterior.
+Fase: 0 CERRADA, 1 BLOQUEADA V17, 2 CERRADA PARCIAL headers/llave/OTS, 3 ABIERTA V22-V24, 4 EN CURSO, 5 EN CURSO.
+Cerrados: V02 headers 25 archivos, V20 llave ARKHE-CI-SIGN 6 archivos, V21 comando OTS 6 archivos, V12 DID placeholder -> did:key:z6Mkjxj...
+Abiertos: 31 - Criticos 1 (V17), Altos 11, Medios 18, Bajos 1.
+Semaforo: OTS ROJO | Legal VERDE headers | Contratos ROJO | Forense AMARILLO traceability desactualizada tras headers | PQC ROJO | Termux VERDE | CI AMARILLO pendiente push | Produccion ROJO.
+Aviso: traceability 43/43 OK ya no aplica tras cambiar 28 archivos en e11ce0f. Regenerar en F5-H con orquestador fixeado.
+Gates APRUEBO: F5-E orquestador, F5-F contratos, F5-G PQC, F5-H regenerar traceability + ZIPs, F5-K ots upgrade, F5-L release v9.0.1.
