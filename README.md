@@ -1,74 +1,60 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
+> ⚠️ **v9 contiene sobreclaims documentados en [ERRATA-v9.md](ERRATA-v9.md).**
+> v9.1 en construcción con implementación real de PQC.
+> Ver [CLAIMS-MATRIX.md](CLAIMS-MATRIX.md) para el estado verificable actual.
+
 # ARKHE-VAULT-GLOBAL
 
-![Build](https://img.shields.io/badge/build-passing-brightgreen)
-![License](https://img.shields.io/badge/license-CC--BY--NC--ND--4.0-blue)
-![GPG](https://img.shields.io/badge/GPG-ARKHE--CI--SIGN-black)
-![OTS](https://img.shields.io/badge/OTS-Bitcoin-orange)
-![Pages](https://img.shields.io/badge/Pages-Live-success)
-![Termux](https://img.shields.io/badge/Hecho_en-Termux-000000)
+**Prototipo experimental de integridad y trazabilidad de archivos.**
 
-**Sellar autoría sin revelar identidad. 100% desde teléfono en Termux, sin PC.**
+Este repositorio reúne scripts y artefactos para registrar hashes, generar un manifiesto y explorar firmas OpenPGP, OpenTimestamps y criptografía poscuántica. Las capacidades no forman un servicio de certificación y varias partes siguen incompletas.
 
-51% Humano / 49% IA [PROPUESTA]. No soy abogado. Borradores para validación de abogado.
+> **Estado C2:** revisión de afirmaciones en curso. El repositorio es público, pero no promocionar capacidades legales, de autoría, PQC ni de producción antes de cerrar la revisión y validar evidencia reproducible.
 
-Autor: Seudónimo ARKHE-VALDOVINOS | DID: did:key:z6Mkjxj... | GPG: ARKHE-CI-SIGN
+## Alcance actual
 
-## Links
+| Componente | Evidencia | Estado y límite |
+|---|---|---|
+| Manifiesto/hash | `forense/traceability.json`, `.sha256`, `arkhe_vault/verificador.py` | Compara hashes de los archivos listados; no prueba identidad, autoría ni fecha legal. |
+| Firmas | Archivos `.sig`; instrucciones en [docs/VERIFICAR-FIRMAS.md](docs/VERIFICAR-FIRMAS.md) | OpenPGP detached con paquete EdDSA observado. La clave pública no está versionada; no afirmar identidad verificada hasta validar la clave por canal independiente. |
+| OpenTimestamps | Archivos `.ots`; instrucciones en [docs/VERIFICAR-OTS.md](docs/VERIFICAR-OTS.md) | Hay proofs en el repo; su estado actual debe comprobarse. No afirmar confirmación Bitcoin sin verificación exitosa del proof correspondiente. |
+| PQC | `ml-kem.py`, `ml-dsa.py`, `src/crypto/pqc_vault.py` | Los dos scripts raíz son demos hash/HMAC, no FIPS 203/204. `pqc_vault.py` invoca liboqs ML-KEM-768 pero no cifra el mensaje ni ofrece flujo de descifrado. No es para datos sensibles. |
+| Compromiso hash | `zkp_commitment.py` | Demo de commitment hash; no es una prueba de conocimiento cero. |
+| Contratos | `src/core/ArkheDAO.sol`, `ArkheLicense.sol` | Prototipos no desplegados y no auditados externamente; no implementan gobernanza 51/49 efectiva. |
+| Pruebas | `tests/` | Cobertura experimental. Consulta CI y ejecuta la suite en un entorno con dependencias instaladas; un test aislado no valida el sistema completo. |
 
-| Recurso | Link |
-| --- | --- |
-| Web | https://sycro-valdovinos.github.io/ARKHE-VAULT-GLOBAL/ |
-| Release v1.0.0 | https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL/releases/tag/v1.0.0 |
-| Verificar | docs/VERIFICAR.md |
-| Legal Berna | docs/LEGAL-BERNA.md |
-| Roadmap | ROADMAP.md |
-| IPFS | QmT62L1mmjCv2QEQWDgqSPVYVW1cmTMtiUZxXbbFmgAn5c |
+Consulta la [matriz de claims](CLAIMS-MATRIX.md) para el inventario de afirmaciones, evidencia, estado y acciones.
 
-## Cómo verificar sin llave privada
+## Verificación
 
-    gpg --verify forense/traceability.json.sig forense/traceability.json
-    sha256sum -c forense/traceability.json.sha256
-    ots verify forense/traceability.json.ots
-    gitleaks detect --source . --config .gitleaks.toml
+Las guías explican qué puede comprobar cada herramienta y qué no:
 
-Debe decir: Good signature, OK, Success, no leaks found.
-Detalle completo en docs/VERIFICAR.md
+- [Hashes, firma y límites de verificación](docs/VERIFICAR.md)
+- [Firmas OpenPGP](docs/VERIFICAR-FIRMAS.md)
+- [Pruebas OpenTimestamps](docs/VERIFICAR-OTS.md)
 
-## Qué tiene
+No hay una clave pública ARKHE-CI-SIGN en el repositorio. No confíes en una clave importada sin comparar su fingerprint por un canal independiente. Los archivos `.sig` y `.ots` existentes pueden referirse a bytes de una versión anterior.
 
-| Módulo | Archivo | Estado |
-| --- | --- | --- |
-| Forense | forense/traceability.json + .sig + .sha256 + .ots | Sellado |
-| Cripto PQC | ml-kem.py/ml-dsa.py Demo hashlib/HMAC, pqc_vault.py Real ML-KEM-768 con oqs, V24 abierto | Demo + Real KEM, sin ML-DSA produccion |
-| ZKP | zkp_commitment.py | Commitment sin revelar secreto |
-| Orquestador | arkhe_orquestador.py | Genera traceability |
-| Verificador | arkhe_vault/verificador.py | Verifica sin llave privada |
-| Docker | Dockerfile + requirements.txt | Listo para ghcr.io |
-| Tests | tests/test_verificador.py | test_zkp OK + test_hash OK |
+## Qué es y qué no es ARKHE
 
-## Gobernanza
+**Es:** un repositorio público con prototipos y material de investigación sobre integridad, trazabilidad y atribución humano-IA.
 
-51% Humano: ARKHE-VALDOVINOS, dueño de visión, dirección y decisión final.
-49% IA: Arquitecto / herramienta, propone código, verifica, no decide.
-IA no es coautora, es gobernanza algorítmica propuesta, no coautoría.
-Detalle en GOVERNANCE.md
+**No es:** asesoría legal; una autoridad certificadora o notario; una prueba automática de autoría o identidad civil; una garantía de admisibilidad ante un tribunal; una plataforma de anonimato; una implementación PQC completa; una DAO operativa; ni evidencia de que una empresa, marca o registro legal esté constituido.
 
-## Legal
+Hashes y timestamps pueden apoyar una revisión técnica de integridad y existencia de datos, si se verifican correctamente. No determinan por sí solos quién creó una obra, quién posee derechos ni qué valor jurídico tendrá la evidencia. La aceptación y efecto legal dependen de la jurisdicción y de las autoridades competentes.
 
-Licencia: CC BY-NC-ND 4.0
-Convenio de Berna: 181 países, obra protegida desde que se crea.
-Prueba: GPG + DID + OTS en Bitcoin + IPFS.
-Detalle en docs/LEGAL-BERNA.md
-No es garantía de millones ni de victoria legal. Requiere validación de abogado.
+**Aviso:** este repositorio y sus documentos no son asesoría legal ni certificación judicial. No prometen registro, autoría, titularidad, protección absoluta, éxito procesal ni validez en tribunales. Consulta a un profesional del derecho para decisiones legales.
 
-## Contribuir
+## Gobernanza propuesta
 
-Lee CONTRIBUTING.md + CODE_OF_CONDUCT.md
-Usa plantilla de Issue y PR. No subas llave privada, token, INE, selfie, email personal.
-Cita con CITATION.cff
+“51% Humano / 49% IA” es una propuesta conceptual de gobernanza del proyecto. No es una métrica calculada, una regla aplicada por los contratos ni una conclusión legal de coautoría. Consulta [GOVERNANCE.md](GOVERNANCE.md).
 
-## Hazaña
+## Licencia y documentación
 
-Hecho 100% desde teléfono en Termux, sin PC, sin Docker, desde Lerma / Toluca.
-git, gh, gpg, ots, gitleaks, python, tor - todo en Termux.
+La licencia indicada en este repositorio es CC BY-NC-ND 4.0. Verifica [`LICENSE`](LICENSE) y las licencias aplicables a dependencias o materiales de terceros antes de reutilizar contenido.
+
+- [Diagnóstico estratégico](ESTRATEGIA-DIAGNOSTICO.md)
+- [Roadmap](ROADMAP.md)
+- [Aviso legal / límites](docs/LEGAL-BERNA.md)
+
+Los cambios documentales de esta revisión alteran los hashes registrados en `forense/traceability.json`; las firmas, proofs y manifiestos no se han regenerado. No deben tratarse como una nueva versión sellada hasta completar y aprobar esa renovación.
