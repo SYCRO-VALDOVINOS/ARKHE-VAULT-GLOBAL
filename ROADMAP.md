@@ -1,34 +1,28 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
-# Roadmap - ARKHE-VAULT-GLOBAL
+# Roadmap — ARKHE-VAULT-GLOBAL
 
-51% Humano / 49% IA [PROPUESTA].
+Este roadmap distingue artefactos existentes de trabajo pendiente. No promete fechas ni resultados legales/comerciales.
 
-## v1.0.0 - Hecho
+## Estado actual
 
-- Repo, README, LICENSE, NOTICE, SECURITY, CONTRIBUTING
-- Guardians 01-02-03 + CodeQL + Dependabot
-- GPG + DID + OTS + gitleaks
-- CITATION.cff, CODEOWNERS, CODE_OF_CONDUCT, SUPPORT, FUNDING, GOVERNANCE
-- docs/VERIFICAR.md, docs/LEGAL-BERNA.md
+- Existe repositorio público con scripts, contratos demo, documentos y workflows.
+- Existen archivos SHA-256, OpenPGP `.sig` y OpenTimestamps `.ots`; su verificación actual no se presume. Consultar las guías de verificación.
+- `ml-kem.py` y `ml-dsa.py` son simulaciones con hashlib/HMAC, no implementaciones FIPS.
+- `src/crypto/pqc_vault.py` invoca ML-KEM-768 mediante liboqs, pero no cifra el mensaje ni implementa un flujo completo de descifrado.
+- Los contratos Solidity no están desplegados ni auditados externamente.
 
-## v2.0.0 - Siguiente
+## Prioridades
 
-- Pages activado
-- Release v1.0.0 con OTS Success
-- Branch protection
-- Primer Discussion + Primer Issue + Primer Project
+1. **C2 — Claims:** completar `CLAIMS-MATRIX.md`, retirar o degradar afirmaciones sin evidencia, y revisar documentos/copies antes de promoción.
+2. **C1 — Software:** tras aprobación de C2, cerrar brechas de verificación, cifrado, pruebas y contratos; solicitar auditoría independiente antes de cualquier uso de producción.
+3. **Evidencia:** validar la clave pública por canal independiente; verificar hashes, firmas y proofs OTS en Termux; actualizar manifiestos solo con aprobación explícita.
+4. **Producto y legal:** validar un caso de uso y obtener asesoría independiente antes de hablar de servicio, registros, compañía, cumplimiento o ventas.
 
-## v3.0.0 - Cripto
+## Aspiraciones no completadas
 
-- ml-kem.py (ML-KEM FIPS 203)
-- ml-dsa.py (ML-DSA FIPS 204)
-- zkp_commitment.py
-- SLSA v1.2 provenance + SBOM
-- Tests + Benchmarks
+- Implementaciones criptográficas conformes con estándares vigentes, interoperables y auditadas.
+- Evidencia OTS reproducible para los artefactos exactos de una versión aprobada.
+- Pruebas automatizadas completas, reportes de cobertura y escaneo reproducible.
+- Revisión legal independiente y estado verificable de cualquier solicitud de marca o registro.
 
-## v4.0.0 - Mundo
-
-- Zenodo DOI
-- IPFS / Arweave copia
-- Marca IMPI + INDAUTOR + WIPO
-- Notario + Apostilla
+“51% Humano / 49% IA” es una propuesta de gobernanza, no una función implementada. No hay promesa de despliegue, registro o publicación de artefactos sin aprobación.

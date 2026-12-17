@@ -1,6 +1,8 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # Reporte Forense
 
+> Snapshot histórico generado el 2026-12-01: lista 34 archivos en esa fecha. No describe el estado actual ni verifica el baseline `3a88c66`; los hashes deben comprobarse contra los bytes originales de cada artefacto.
+
 - Fecha: 2026-12-01T17:47:53.987856+00:00
 - Seudonimo: ARKHE-VALDOVINOS
 - Archivos: 34

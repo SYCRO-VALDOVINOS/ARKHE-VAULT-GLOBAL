@@ -1,15 +1,21 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
-# AUDIT-FORENSE-ZIPS - ZIPs y traceability
-## ZIPs
-- FUNDING-ZIP: 00-OVERVIEW.md identico al versionado [HECHO].
-- INDAUTOR-ZIP: ArkheDAO.sol identico al versionado [HECHO].
-- IMPI-ZIP V26: SOLICITUD_MARCA.md en ZIP sin header, versionado con header tras b39c0a9. ZIP desactualizado, regenerar tras fixes.
-- Regla: ZIP es snapshot, no fuente. Fuente canonica = carpeta versionada. Regenerar ZIPs solo tras APRUEBO y tras fixes de headers/DID.
-## Traceability V27
-- forense/traceability.json es la actual: 43/43 OK BAD 0 MISSING 0, timestamp 2026-12-01T20:41:27.
-- paper/03-TRAZABILIDAD.json y docs/traceability.json son viejas: timestamp 19:37:33, 2 hashes distintos.
-- Fix: eliminar paper/docs duplicados o regenerarlos desde forense, no mantener 3 copias divergentes.
-- OTS: forense/traceability.json.ots NO corresponde a forense actual (fd9b1c1c vs c80d0352). No usar hasta re-sellar con APRUEBO.
-## Secretos
-- Sin .env, sin .env.example, sin private key en repo [HECHO].
-- arkhe_orquestador.py lee ARKHE_DID y ARKHE_GPG_KEY de env. Verificar que GPG_KEY sea ID publico, no privada.
+# Notas históricas — ZIPs y manifiestos
+
+Este archivo contiene observaciones de auditorías anteriores, no una verificación del estado actual. No usar conteos, hashes ni referencias de proofs históricos como hechos del baseline `3a88c66`.
+
+## Alcance
+
+- Los ZIP y archivos `.tar.gz` son snapshots; la carpeta versionada no garantiza que el paquete corresponda al HEAD actual.
+- Se han registrado diferencias históricas entre carpetas y paquetes de funding, INDAUTOR e IMPI. No se regeneran en esta revisión.
+- Se registraron discrepancias históricas entre proofs OTS y archivos de traceability. No se pudo comprobar el estado de los proofs actuales en este entorno.
+- El manifiesto de traceability cambia con las fuentes; modificar documentación puede dejar sus hashes desactualizados.
+
+## Antes de usar o redistribuir un paquete
+
+1. Identificar el commit exacto del que se generó.
+2. Comprobar hashes de los archivos extraídos contra el manifiesto esperado.
+3. Verificar firmas con una clave pública cuyo fingerprint se haya validado por un canal independiente.
+4. Verificar proofs OTS en Termux para los mismos bytes.
+5. No regenerar ZIPs, manifiestos, firmas o proofs sin autorización explícita.
+
+Los archivos de este repositorio no demuestran por sí solos que una solicitud de marca, registro de obra o entidad jurídica haya sido presentada o aprobada.

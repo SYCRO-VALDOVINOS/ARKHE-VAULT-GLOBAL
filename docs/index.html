@@ -1,46 +1,35 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>ARKHE-VAULT v9.0.1 — Protocolo de Atribución Humano-IA</title>
-<style>
-body{font-family:monospace;background:#0a0a0a;color:#e0e0e0;max-width:800px;margin:2em auto;padding:1em}
-h1{color:#f0c040}a{color:#60c0ff}code{background:#1a1a1a;padding:2px 6px}
-.box{border:1px solid #333;padding:1em;margin:1em 0}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARKHE-VAULT-GLOBAL — prototipo de integridad</title>
 </head>
 <body>
-<h1>ARKHE-VAULT v9.0.1</h1>
-<p><strong>Protocolo de atribución Humano-IA · Gobernanza 51% Humano / 49% IA</strong></p>
-
-<div class="box">
-<h2>🔐 Verificación independiente</h2>
-<p>Hash raíz: <code id="hash">cargando...</code></p>
-<p>Manifiesto: <a href="../forense/traceability.json">traceability.json</a></p>
-<p>Firma GPG: <a href="../forense/traceability.json.sig">traceability.json.sig</a></p>
-<p>Anclaje Bitcoin: <a href="../forense/traceability.json.ots">OpenTimestamps</a></p>
-</div>
-
-<div class="box">
-<h2>📦 Componentes</h2>
-<ul>
-<li>Criptografía: SHA-256 + GPG EdDSA + ML-KEM-768 real solo en pqc_vault.py con oqs, ml-kem.py/ml-dsa.py son demo</li>
-<li>Smart Contracts: ArkheDAO.sol + ArkheLicense.sol en src/core — NO desplegados, NO auditados externamente</li>
-<li>Legal: Acta Constitutiva DAO LLC + NDA anti-perfilado</li>
-<li>Guardianes IA: 4 workflows en GitHub Actions</li>
-<li>Licencia: CC BY-NC-ND 4.0</li>
-</ul>
-</div>
-
-<div class="box">
-<h2>🔗 Repositorio</h2>
-<p><a href="https://github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL">github.com/SYCRO-VALDOVINOS/ARKHE-VAULT-GLOBAL</a></p>
-</div>
-
-<script>
-fetch('traceability.json').then(r=>r.json()).then(d=>{
-  document.getElementById('hash').textContent = (d.raiz||d.root||'N/A').slice(0,32)+'...';
-});
-</script>
+  <main>
+    <h1>ARKHE-VAULT-GLOBAL</h1>
+    <p><strong>Prototipo experimental de integridad y trazabilidad de archivos.</strong></p>
+    <p>Los hashes, firmas y proofs requieren verificación sobre la versión exacta. La clave pública GPG no está versionada y el estado OTS actual no se presume.</p>
+    <h2>Componentes experimentales</h2>
+    <ul>
+      <li>Verificación local de hashes SHA-256; no demuestra autoría ni identidad.</li>
+      <li>Firmas OpenPGP detached; falta publicar y validar la clave pública por un canal independiente.</li>
+      <li>OpenTimestamps: hay proofs en el repositorio, pendientes de verificación actual.</li>
+      <li>Los scripts ML-KEM/ML-DSA son demos; el prototipo liboqs no cifra el mensaje.</li>
+      <li>Contratos Solidity no desplegados ni auditados externamente.</li>
+    </ul>
+    <h2>Qué no es ARKHE</h2>
+    <p>No es asesoría legal, certificación judicial, prueba automática de autoría o identidad civil, anonimato garantizado, PQC completa ni DAO operativa. Ningún archivo garantiza admisibilidad ante un tribunal.</p>
+    <p><strong>Aviso:</strong> consulta a un abogado para asuntos jurídicos. Esta página no promete registro, titularidad ni resultado judicial.</p>
+    <nav>
+      <a href="../README.md">README</a> ·
+      <a href="../CLAIMS-MATRIX.md">Matriz de claims</a> ·
+      <a href="../ERRATA-v9.md">Errata v9</a> ·
+      <a href="VERIFICAR.md">Verificación</a> ·
+      <a href="VERIFICAR-FIRMAS.md">Firmas</a> ·
+      <a href="VERIFICAR-OTS.md">OpenTimestamps</a> ·
+      <a href="LEGAL-BERNA.md">Aviso legal</a>
+    </nav>
+  </main>
 </body>
 </html>
