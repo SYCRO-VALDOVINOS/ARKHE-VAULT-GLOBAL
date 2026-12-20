@@ -4,7 +4,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test tests/kodice.test.mjs",
+    "test": "node --test tests/",
     "keygen": "node scripts/kodice-keygen.mjs"
   }
 }

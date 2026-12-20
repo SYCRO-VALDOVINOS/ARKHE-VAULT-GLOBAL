@@ -1,0 +1,6 @@
+node_modules/
+.kodice-keys/
+data/
+.env
+.env.*
+!.env.example
