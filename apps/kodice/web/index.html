@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>ARKHE — Verificar (KÓDICE V1.4)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+    .box { border: 1px solid #ccc; padding: 1rem; border-radius: 6px; margin-top: 1rem; }
+    .warn { background: #fff3cd; border-color: #ffeeba; color: #856404; padding: .75rem; border-radius: 6px; }
+    input, button { padding: .5rem; font-size: 1rem; margin: .25rem 0; }
+    code { background: #f5f5f5; padding: .1rem .3rem; border-radius: 3px; word-break: break-all; }
+    small { color: #666; }
+  </style>
+</head>
+<body>
+  <h1>ARKHE — Verificar documento</h1>
+
+  <div class="warn">
+    <strong>Demo local.</strong> Los hashes se calculan en tu navegador (WebCrypto).
+    La verificación por firma Ed25519 requiere un servidor corriendo con
+    <code>KODICE_PUBLIC_KEY_PEM</code> configurada — ver <code>apps/kodice/api/</code>.
+    Este HTML <strong>no</strong> envía tus datos a terceros.
+  </div>
+
+  <h2>1. Calcular hashes de un archivo</h2>
+  <input type="file" id="f">
+  <div>
+    <label>Folio: <input id="folio" placeholder="ARKHE-..."></label>
+  </div>
+  <div>
+    <label>Cliente / obra: <input id="nombre" placeholder="--"></label>
+  </div>
+  <button onclick="calc()">Calcular hashes</button>
+
+  <div class="box" id="out">Esperando archivo...</div>
+
+  <h2>2. Verificar un interaction_id</h2>
+  <input id="iid" placeholder="interaction_id (hex 64)">
+  <button onclick="verify()">Verificar contra servidor</button>
+  <div class="box" id="vout">Sin verificación aún.</div>
+
+  <h2>3. Verificar firma local (si tienes el registro)</h2>
+  <small>Pega el JSON del certificado y la clave pública PEM de <code>KODICE_PUBLIC_KEY_PEM</code>.</small>
+  <div>
+    <textarea id="json" rows="4" cols="60" placeholder='{"version":"V1.4-FORENSE",...}'></textarea>
+  </div>
+  <div>
+    <textarea id="pubpem" rows="3" cols="60" placeholder="-----BEGIN PUBLIC KEY-----&#10;...&#10;-----END PUBLIC KEY-----"></textarea>
+  </div>
+  <button onclick="verifyLocal()">Verificar firma (local)</button>
+  <div class="box" id="lout">Sin verificación local aún.</div>
+
+  <script>
+    async function hexOf(buf) {
+      const h = await crypto.subtle.digest('SHA-256', buf);
+      return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2,'0')).join('');
+    }
+    async function hexOf512(buf) {
+      const h = await crypto.subtle.digest('SHA-512', buf);
+      return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2,'0')).join('');
+    }
+
+    async function calc() {
+      const file = document.getElementById('f').files[0];
+      if (!file) return alert('Elige un archivo primero');
+      const folio = document.getElementById('folio').value || 'ARKHE-' + Date.now();
+      const nombre = document.getElementById('nombre').value || '--';
+      const buf = await file.arrayBuffer();
+      const s256 = await hexOf(buf);
+      const s512 = await hexOf512(buf);
+      const fecha = new Date().toISOString();
+      document.getElementById('out').innerHTML =
+        `<b>FOLIO:</b> ${folio}<br>
+         <b>OBRA:</b> ${nombre}<br>
+         <b>FECHA:</b> ${fecha}<br>
+         <b>ARCHIVO:</b> ${file.name} — ${file.size} bytes<br>
+         <b>SHA-256:</b> <code>${s256}</code><br>
+         <b>SHA-512:</b> <code>${s512}</code><br>
+         <small>Hashes calculados localmente. Estado de firma: pendiente de sellado por servidor.</small>`;
+    }
+
+    async function verify() {
+      const iid = document.getElementById('iid').value.trim();
+      if (!iid) return alert('Pega un interaction_id');
+      const r = await fetch(`/api/verify?interaction_id=${encodeURIComponent(iid)}`).catch(e => null);
+      if (!r) {
+        document.getElementById('vout').innerHTML = '<b>Servidor no disponible.</b> Levanta <code>node apps/kodice/api/server.mjs</code> o despliega el endpoint.';
+        return;
+      }
+      const j = await r.json();
+      document.getElementById('vout').innerHTML = `<pre>${JSON.stringify(j, null, 2)}</pre>`;
+    }
+
+    function pemToDer(pem) {
+      const b64 = pem.replace(/-----[^-]+-----/g, '').replace(/\s+/g, '');
+      const bin = atob(b64);
+      const der = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) der[i] = bin.charCodeAt(i);
+      return der.buffer;
+    }
+
+    function hexToU8(hex) {
+      const u = new Uint8Array(hex.length / 2);
+      for (let i = 0; i < u.length; i++) u[i] = parseInt(hex.substr(i * 2, 2), 16);
+      return u;
+    }
+
+    function canonicalize(v) {
+      if (v === null || typeof v !== 'object') return JSON.stringify(v);
+      if (Array.isArray(v)) return '[' + v.map(canonicalize).join(',') + ']';
+      return '{' + Object.keys(v).sort().map(k => JSON.stringify(k) + ':' + canonicalize(v[k])).join(',') + '}';
+    }
+
+    async function verifyLocal() {
+      try {
+        const reg = JSON.parse(document.getElementById('json').value);
+        const pem = document.getElementById('pubpem').value;
+        const base = {
+          version: reg.version, interaction_id: reg.interaction_id,
+          session_id: reg.session_id, input_hash: reg.input_hash,
+          output_hash: reg.output_hash, timestamp: reg.timestamp,
+          responsable: reg.responsable, obra_ref: reg.obra_ref,
+        };
+        const canon = canonicalize(base);
+        const hashBuf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(canon));
+        const hashHex = [...new Uint8Array(hashBuf)].map(b => b.toString(16).padStart(2,'0')).join('');
+        const hashOk = hashHex === reg.hash_registro;
+
+        const key = await crypto.subtle.importKey('spki', pemToDer(pem), { name: 'Ed25519' }, false, ['verify']);
+        const sigOk = await crypto.subtle.verify('Ed25519', key, hexToU8(reg.firma_operador), hexToU8(reg.hash_registro));
+
+        document.getElementById('lout').innerHTML =
+          `<b>hash_valido:</b> ${hashOk}<br><b>firma_valida:</b> ${sigOk}<br>
+           <small>Si ambos son true: registro íntegro y firmado por la clave pública indicada.</small>`;
+      } catch (e) {
+        document.getElementById('lout').textContent = 'Error: ' + e.message;
+      }
+    }
+  </script>
+</body>
+</html>
