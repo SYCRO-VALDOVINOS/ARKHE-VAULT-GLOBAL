@@ -1,7 +1,7 @@
 <!-- ARKHE-VAULT-GLOBAL | CC BY-NC-ND 4.0 | 51% Humano / 49% IA -->
 # CLAIMS-MATRIX — revisión C2
 
-Baseline analizado: `3a88c664f771ddc0c266e757583032691437711c` (`main`, repositorio remoto público).
+Baseline analizado: `3a88c664f771ddc0c266e757583032691437711c` (`main`, repositorio remoto público). **Actualización 2026-12-20:** añadida sección KÓDICE V1.4 (PRs #11, #12), sin alterar las filas previas.
 Fecha de revisión: 2026-12-17. Las referencias `archivo:línea` apuntan al contenido del baseline, antes de este parche local.
 
 Esta matriz evalúa si la evidencia del repositorio respalda la formulación; no es auditoría legal, certificación criptográfica ni auditoría de seguridad. Un estado **DEMOSTRADO** significa que la propiedad estrecha indicada se comprobó en código o artefactos, no que pruebe autoría o validez legal.
@@ -72,6 +72,34 @@ No se encontró `ML-DSA-87` ni `Ed25519` en los archivos rastreados del baseline
 | `.github/workflows/guardian-03-legal.yml:1-23` | Guardian valida cumplimiento legal | Comprueba presencia de strings de header CC BY-NC-ND / ARKHE en archivos cambiados; no valida licencia, derechos, registros ni legalidad. | FALSO como validación legal. Llamarlo chequeo mecánico de header. |
 
 `docs/README.md` y `docs/CNAME` no contienen claims técnicos o legales-materiales adicionales relevantes para C2; se dejan sin cambios. Las referencias de documentación anterior se registran aquí para que la matriz cubra el estado pre-parche.
+
+## Claims KÓDICE V1.4 (añadido posterior al baseline 3a88c66)
+
+KÓDICE V1.4 se añadió en PRs #11 (`d527cca`) y #12 (`875f298`) el 2026-12-20. Es un módulo de firma + trazabilidad local. **No** sustituye a las claims previas de v9; las complementa con honestidad.
+
+Notas de alcance:
+- Criptografía: **Ed25519 + SHA-256** (clásica, no post-cuántica).
+- Persistencia: JSONL local (`KODICE_STORE`) o Supabase (schema en `sql/`, no deployado).
+- Servidor: `apps/kodice/api/server.mjs` — loopback `127.0.0.1:8787`, no público.
+- Llave privada: fuera del repo (`~/.kodice-keys/private.pem`, chmod 600). Llave pública (Ed25519 SPKI): `MCowBQYDK2VwAyEAEaL1ObU7N5dNJ/oK7qsZItYK4766l1MWXgYb6GrDRec=`.
+- PII: `KODICE_RESPONSABLE_ID` por ENV (default `ARKHE-VALDOVINOS`), no hardcodeado.
+
+| Claim / ubicación | Evidencia y límite | Estado | Acción propuesta |
+|---|---|---|---|
+| Firma Ed25519 por interacción | `apps/kodice/lib/seal.mjs`; tests `kodice.test.mjs` (3 pass, Node v24.24.0, 2026-12-20); `interaction_id` sellado+verificado por `curl` contra `api/server.mjs` | DEMOSTRADO (local, llave del operador) | Documentar fingerprint + flujo en `docs/VERIFICAR-KODICE.md`; no llamarlo "post-quantum" |
+| JSON canónico determinista | `apps/kodice/lib/canonical.mjs`; test `canonical determinista` (pass) | DEMOSTRADO | — |
+| Store local JSONL | `apps/kodice/lib/store.mjs`; test `seal + store + verify round-trip` (pass) | DEMOSTRADO (local) | — |
+| Server HTTP `/api/seal` + `/api/verify` | `apps/kodice/api/server.mjs`; verificado `curl` 2026-12-20 (`VERIFICADO` iid real, `NO_ENCONTRADO` iid inexistente); fail-closed | DEMOSTRADO (loopback `127.0.0.1:8787`) | Documentar como local-only; no es endpoint público |
+| Verifier web | `apps/kodice/web/index.html`; SHA-256/SHA-512 WebCrypto locales; sin `api.qrserver.com`; botón "verificar contra servidor" | PARCIAL (hashes locales OK; verificación de firma requiere server local o pegar registro+pubkey) | Etiquetar como demo local |
+| MRA filtro ético | `apps/kodice/lib/ethics.mjs` blocklist + disclaimer | PARCIAL (filtro básico, evadible) | No presentar como filtro inviolable ni garantía ética |
+| Persistencia Supabase | `apps/kodice/sql/kodice_registros.sql` (schema + RLS service_role) | NO DEMOSTRADO | Deploy y prueba de flujo real pendientes |
+| Endpoint público `/api/verify` desplegado | No deployado | NO DEMOSTRADO | Fuera de scope hasta deploy |
+| "QRNG" / "aleatoriedad cuántica" | No está en `apps/kodice/` (usa `crypto.randomBytes`, CSPRNG) | ELIMINADO del repo | Si aparece en material externo (PDF, web, oficio, README), corregir a CSPRNG |
+| "Plena validez forense" / "admisibilidad automática" | No está en `apps/kodice/`; respuestas dicen "valoración judicial corresponde a autoridad competente" | ELIMINADO / degradado | Si aparece en material externo, corregir |
+| PII en código | `KODICE_RESPONSABLE_ID` por ENV (default `ARKHE-VALDOVINOS`); sin nombre completo, teléfono ni domicilio | PARCIAL | Auditar `README.md`, `docs/` públicos y `apps/kodice/` por PII real |
+| Firma GPG de KÓDICE | No aplica: usa Ed25519 raw vía `crypto.sign`, no GPG | N/A | — |
+| "NOM/NMX aprobada" | No hay expediente ni número | NO DEMOSTRADO | Solo propuesta/oficio; no anunciar |
+| KÓDICE V1.3 con QRNG / MAS numerológico como "secreto industrial" | `apps/kodice/` V1.4 solo implementa firma+trazabilidad; MAS no está en V1.4 | NO DEMOSTRADO | Retirar del material externo si aparece; si se quiere implementar, hacerlo como demo explícita |
 
 ## Alcance del parche local
 
