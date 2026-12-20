@@ -1,0 +1,10 @@
+{
+  "name": "arkhe-kodice",
+  "version": "1.4.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/kodice.test.mjs",
+    "keygen": "node scripts/kodice-keygen.mjs"
+  }
+}
